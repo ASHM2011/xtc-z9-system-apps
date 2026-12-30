@@ -1,0 +1,320 @@
+# CODE_MAP · XTCLauncher
+
+- 包名：`com.xtc.i3launcher`
+- 版本：`14.6.56.Develop_Qcom_AW_Launcher_J2650_G95a202a2d9` ｜ 应用名：手表桌面
+- 源码目录：`sys/XTCLauncher/sources`
+- java 文件数：15250
+
+## 入口 / 组件
+- **LAUNCHER Activity**：`com.xtc.i3launcher.other.newContact.view.OSContactActivity`, `com.xtc.i3launcher.other.looppicture.view.activity.LoopPictureActivity`
+
+### activity（106）
+- 导出：53，其中无权限保护：53
+- `com.xtc.watchfaceformat.wearinteractive.MusicBoxInteractiveActivity` [exported] actions=musicbox
+- `com.xtc.watchfaceformat.wearinteractive.CrownInteractiveActivity` [exported] actions=interactive
+- `com.xtc.web.core.jump.JumpManager` [exported]
+- `com.xtc.ui.widget.selfstart.SelfStartActivity`
+- `com.xtc.ui.widget.privacy.PrivacyUriActivity`
+- `com.xtc.architecture.mvp.PermissionListActivity`
+- `com.xtc.antiaddiction.anti.view.AntiAddDebugActivity`
+- `com.xtc.antiaddiction.anti.view.AntiAddSecretCodeActivity`
+- `com.xtc.antiaddiction.time.view.DurationListActivity`
+- `com.xtc.faceunlock.module.facedelete.FaceDeleteActivity` [exported] actions=facedelete
+- `com.xtc.faceunlock.module.faceenroll.FaceEnrollActivity` [exported] actions=faceenroll
+- `com.xtc.share.view.ShareToChatActivity` [exported]
+- `com.xtc.share.view.ShareToMomentActivity` [exported]
+- `com.xtc.colorui.activity.ConfigActivity` [exported] actions=ConfigActivity
+- `com.xtc.sporthealth.HighTemperatureActivity` [exported] actions=ACTION_LOW_FEVER_REMINDER
+- `com.xtc.sporthealth.wearguide.WearGuide3Activity` [exported] actions=wearreminder
+- `com.xtc.sporthealth.wearguide.WearGuide2Activity` [exported]
+- `com.xtc.sporthealth.wearguide.WearGuide1Activity` [exported] actions=wearreminder
+- `com.xtc.business.iot.view.webview.WebActivity`
+- `com.xtc.business.iot.view.IotTouchActivity`
+- `com.xtc.business.iot.view.GuideInstallActivity`
+- `com.xtc.contact.module.share.view.ShareContactPermissionActivity` [exported] actions=ShareContactPermissionActivity
+- `com.xtc.initservice.other.mode.guide.AccessibilityGuideMoreActivity`
+- `com.xtc.initservice.other.mode.guide.AccessibilitySelectionActivity`
+- `com.xtc.initservice.other.mode.guide.AccessibilityInitActivity`
+- `com.xtc.initservice.other.mode.widget.AccessibilityExitTipActivity`
+- `com.xtc.initservice.other.mode.widget.AccessibilityTipActivity`
+- `com.xtc.initservice.other.view.OSTypeConfigActivity` [exported] actions=ACTION_OS_TYPE_CONFIG_ACTIVITY
+- `com.xtc.initservice.other.mode.service.official_disable.module.view.AbnormalDisabledActivity`
+- `com.xtc.initservice.other.mode.service.official_disable.module.view.OfficialDisabledActivity`
+- `com.xtc.initservice.other.mode.service.watchlongendurance.activity.WatchLongEnduranceRecorderSettingActivity` [exported] actions=WatchLongEnduranceRecorderSettingActivity
+- `com.xtc.initservice.other.view.ExitModeTipContentActivity` [exported]
+- `com.xtc.initservice.other.view.ExitModeTipTitleActivity` [exported]
+- `com.xtc.traffic.module.view.DataTrafficDetailsActivity` [exported] actions=DatatrafficDetails
+- `com.xtc.traffic.module.view.MainActivity`
+- `com.xtc.keyguard.notification.setting.LockScreenNotificationSettingActivity` [exported] actions=LockScreenNotificationSetting
+- `com.xtc.junior.view.JuniorGuideActivity` [exported] actions=SeniorGuideActivity
+- `com.xtc.keyguard.earthquake.view.AboutEarthquakeActivity`
+- `com.xtc.keyguard.earthquake.view.EarthquakeActivity` [exported] actions=EarthquakeActivity
+- `com.xtc.keyguard.earthquake.view.EarthquakeTipActivity`
+- `com.xtc.systemui.lockscreen.view.QuickCallActivity`
+- `com.android.systemui.volume.VolumeDialogActivity`
+- `com.xtc.initservice.other.paipop.PaiPushSettingActivity`
+- `com.xtc.systemui.statusbar.notification.NotificationActivity`
+- `com.android.systemui.screenshot.ScreenshotShareActivity` [exported]
+- `com.xtc.i3launcher.module.key.activity.PowerKeyDoublePressFunctionActivity` [exported] actions=deeplink
+- `com.xtc.i3launcher.module.tts.TTSSettingActivity` [exported] actions=setting
+- `com.xtc.i3launcher.module.fun.DisabledForbidActivity` [exported] actions=ForbidActivity
+- `com.xtc.i3launcher.other.newContact.view.OSContactActivity` [exported] actions=MAIN
+- `com.xtc.i3launcher.module.hotspot.HotspotEdit2Activity`
+- `com.xtc.i3launcher.module.hotspot.HotspotEditActivity` [exported] actions=deeplink
+- `com.xtc.i3launcher.module.hotspot.HotspotSettingActivity` [exported] actions=HotSpotSetting,directive
+- `com.xtc.i3launcher.other.pagecustom.PageSortActivity`
+- `com.xtc.i3launcher.other.pagecustom.PageAddActivity`
+- `com.xtc.i3launcher.other.pullupshortcuts.view.AppListShortcutsEditActivity`
+- `com.xtc.i3launcher.module.key.activity.PowerKeyLongPressFunctionActivity` [exported] actions=deeplink
+- `com.xtc.i3launcher.module.key.activity.PowerKeyShortPressFunctionActivity` [exported] actions=deeplink
+- `com.xtc.i3launcher.module.key.activity.ColorCorrectorActivity` [exported] actions=rectify
+- `com.xtc.i3launcher.module.key.activity.PowerKeySettingActivity` [exported] actions=PowerKeySetting
+- `com.xtc.i3launcher.module.home.view.activity.BindPermissionTipActivity` [exported] actions=bind
+- … 其余 46 个见 manifest.txt
+
+### service（39）
+- 导出：22，其中无权限保护：15
+- `com.xtc.assistantapi.runtime.AssistantFunctionService` [exported] actions=directive
+- `com.xtc.themelib.server.themeServer.ThemeChangeService` [exported] actions=ICON_CHANGE,CLOCK_CHANGE,BACKGROUND_CHANGE
+- `com.xtc.bigdata.report.upload.ReportIntentService`
+- `com.xtc.bigdata.collector.exception.CrashIntentService`
+- `com.xtc.im.watch.dispatch.MessageDispatchService`
+- `com.xtc.im.watch.bridge.BridgeService` [exported] actions=bridge
+- `com.xtc.im.core.app.bridge.AppReviveService` [exported] actions=pushinfo,pushdata
+- `com.xtc.im.core.push.PushService$InnerService`
+- `com.xtc.im.core.push.PushService` [exported] actions=PushService
+- `com.xtc.downloadlib.service.NetworkMonitorService` [exported]
+- `com.xtc.crash.CrashRebootService`
+- `com.xtc.crash.CrashService`
+- `com.xtc.tts.engine.XtcTTSServer` [exported] actions=TTS_SERVICE
+- `com.xtc.keepalive.DaemonService`
+- `com.xtc.i3launcher.location.service.AgentLocationService` [exported] actions=LocationService
+- `com.xtc.colorui.service.ColorService`
+- `com.xtc.business.iot.appwidget.IotDeviceUpdateService`
+- `com.xtc.business.iot.appwidget.RemoteViewServiceImp` [perm=BIND_REMOTEVIEWS]
+- `com.xtc.headset.HeadsetSimpleService` [exported, perm=HEADSET]
+- `com.xtc.initservice.service.InitAppInfoService`
+- `com.xtc.traffic.service.NetSpeedService`
+- `com.xtc.traffic.service.TrafficService` [exported] actions=TrafficService
+- `com.xtc.clockwidget.module.newwallpaper.WallpaperCtrlService` actions=IWallpaperCtrl
+- `com.xtc.clockwidget.module.newwallpaper.AllWallpaperService` [exported, perm=BIND_WALLPAPER] actions=WallpaperService
+- `com.xtc.clockwidget.module.upgrade.service.InstallAppService` [exported]
+- `com.xtc.clockwidget.module.upgrade.service.DownloadService` [exported]
+- `com.android.systemui.screenshot.ImageShareService` [exported, perm=PERMISSION_ACCESS_SCREENSHOT_SERVICE] actions=ImageShareService
+- `com.android.systemui.keyguard.LauncherKeyguardService` [exported] actions=KeyguardService
+- `com.xtc.keyguard.earthquake.util.LocationService`
+- `com.xtc.keyguard.earthquake.EarthquakeService`
+- `com.android.systemui.screenshot.TakeScreenshotService` [exported, perm=PERMISSION_ACCESS_SCREENSHOT_SERVICE] actions=TakeScreenshotService
+- `com.xtc.systemui.statusbar.notification.NotificationListener` [exported, perm=BIND_NOTIFICATION_LISTENER_SERVICE] actions=NotificationListenerService
+- `com.xtc.i3launcher.service.LauncherProxyService` [exported, perm=LAUNCHER_PROXY_SERVICE] actions=LauncherProxyService
+- `com.xtc.i3launcher.other.appwidget.address.AddressDataService`
+- `com.xtc.i3launcher.module.inwater.InWaterService`
+- `com.xtc.i3launcher.assistant.AssistantIntentService` [exported] actions=directive
+- `com.xtc.i3launcher.other.camera.FlipSnapService` [exported] actions=FlipSnapService
+- `com.xtc.i3launcher.other.contact.service.ContactDialerService` [exported, perm=PERMISSION_CONNECTION] actions=ContactDialerService
+- `com.xtc.i3launcher.other.transparentvideo.TransparentVideoService` [exported] actions=TransparentVideoService
+
+### receiver（85）
+- 导出：81，其中无权限保护：79
+- `com.xtc.system.music.notification.MusicNotificationReceiver`
+- `com.xtc.themelib.server.themeServer.ThemeChangeReceiver` [exported] actions=ICON_CHANGE,CLOCK_CHANGE,BACKGROUND_CHANGE
+- `com.xtc.bigdata.report.upload.FixTimeReceiver` [exported] actions=fixtimetriger
+- `com.xtc.bigdata.monitor.receiver.MonitorStartReceiver` [exported] actions=watchdogs,ACTION_CHANGE_REGION
+- `com.xtc.im.watch.receiver.PushInfoReceiver` [exported] actions=push_info_changed
+- `com.xtc.im.watch.receiver.AppInstallerReceiver` [exported] actions=PACKAGE_REMOVED,PACKAGE_ADDED,PACKAGE_REPLACED
+- `com.xtc.xtcoco.CodeCoverageReceiver` [exported] actions=ec
+- `com.xtc.common.resource.exception.TestCrashReceiver` [exported] actions=trigger
+- `com.xtc.antiaddiction.time.receiver.StartDurationReceiver` [exported] actions=SECRET_CODE,SECRET_CODE
+- `com.xtc.antiaddiction.anti.receiver.AlarmClockReceiver` [exported] actions=ANTI_ADDICTION,ANTI_ADDICTION,ANTI_ADDICTION_REMIND
+- `com.xtc.antiaddiction.common.receiver.AntiAddictionReceiver` [exported] actions=INIT_SUCCESS,TEST_TEST,ACTION_SHUTDOWN
+- `com.xtc.modulemanager.server.ModuleSwitchTaskReceiver` [exported] actions=module_switch_alarm,conf_update
+- `com.xtc.authoritymanage.receiver.InitAuthorityReceiver` [exported] actions=heartbeat_success,INIT_SUCCESS,INIT_ACTION
+- `com.xtc.function.FunctionImReceiver` [exported] actions=data
+- `com.xtc.i3launcher.status.battery.monitor.reciver.BatteryMonitorReceiver` [exported, perm=DUMP] actions=BOOT_COMPLETED,BATTERY_MONITOR,TODAY_RANKINGS
+- `com.xtc.i3launcher.location.receiver.WifiCollectReceiver` [exported] actions=COLLECT_SCAN_RESULTS
+- `com.xtc.i3launcher.outside.alarmclock.AlarmReceiver` [exported] actions=ALARM_VIEW_SHOWING,ALARM_STOP,start
+- `com.xtc.colorui.receiver.SecImPushReceiver` [perm=SEND_PUSH_MESSAGE] actions=data
+- `com.xtc.motion.MotionReceiver` [exported] actions=DATE_CHANGED,updatetarget
+- `com.xtc.i3launcher.develop.config.receiver.OSTypeConfigReceiver` [exported] actions=SECRET_CODE
+- `com.xtc.i3launcher.develop.config.receiver.ChangeServerReceiver` [exported] actions=SECRET_CODE
+- `com.xtc.i3launcher.develop.permission.PermissionGivenReceiver` [exported] actions=overlay
+- `com.xtc.i3launcher.develop.gps.AgentConfigurationReceiver` [exported] actions=Config_Gps,Reset_Interval,Set_Interval
+- `com.xtc.sporthealth.SportHealthReceiver` [exported] actions=ACTION_CREATE_WEAR_REMIND_NOTIFICATION,ACTION_START_WEAR_REMIND_ALARM,ACTION_CREATE_WEAR_REMIND_NOTIFICATION
+- `com.xtc.business.iot.appwidget.IotAppWidget` [exported] actions=APPWIDGET_UPDATE,WidgetProvider,listDataUpdate
+- `com.xtc.contact.receiver.InitServiceSyncReceiver` [exported] actions=INIT_SUCCESS
+- `com.xtc.initservice.other.mode.im.IMPushInfoReceiver` [exported] actions=push_info_changed
+- `com.xtc.initservice.receiver.MigrateReceiver` [exported] actions=MIGRATE_DONE,WATCH_ID_NULL
+- `com.xtc.initservice.receiver.DozeReceiver` [exported] actions=BOOT_COMPLETED,INIT_ACTION,ACTION_CHANGE
+- `com.xtc.initservice.receiver.NotReportAppReceiver` [exported] actions=NOT_REPORT
+- `com.xtc.initservice.receiver.ShutdownReceiver` [exported] actions=ACTION_SHUTDOWN
+- `com.xtc.initservice.receiver.SmsMsgReceiver` [exported] actions=SMS_SENT
+- `com.xtc.initservice.receiver.AlarmReceiver` [exported] actions=INIT_SERVICE,POWER_OFF,CLASS_MODE
+- `com.xtc.initservice.receiver.AutoOpenReceiver` [exported, perm=AUTO_POWERUP] actions=AUTO_POWERON,CANCEL_ALL_POWERON
+- `com.xtc.initservice.receiver.InitServiceIMReceiver` [exported] actions=data,conf_update
+- `com.xtc.initservice.receiver.ObtainSimNumberReceiver` [exported] actions=ACTION_REPORT_TEL_NUM,ACTION_UPLOAD_TEL_NUM
+- `com.xtc.officialrestrict.im.RestrictAppsImReceiver` [exported] actions=data
+- `com.xtc.smartpowersave.heat.SpsReceiver` [exported] actions=INIT_SUCCESS,SMART_POWER_MODE_THRESHOLD_CHANGE
+- `com.xtc.traffic.lowtrafficstatus.LowTrafficReceiver` [exported] actions=BOOT_COMPLETED,TCP_CONNECT_FAILED,INIT_ACTION
+- `com.xtc.traffic.TrafficControlReceiver` [exported] actions=NETWORK_POLICY_LIMIT,OPEN_MOBILE_DATA,CLOSE_MOBILE_DATA
+- `com.xtc.traffic.service.TrafficService$TrafficUploadReceiver`
+- `com.xtc.clockwidget.module.engine.CustomReceiver` [exported] actions=change_font_reboot,update_preview,update_preview
+- `com.android.systemui.transparentvideo.receiver.TransparentVideoReceiver` [exported] actions=easter_egg_alarm,easter_egg_check_resource,ACTION_CITY_CHANGE
+- `com.xtc.keyguard.earthquake.receiver.EarthquakeCloseVoiceReceiver` [exported] actions=NEW_OUTGOING_CALL
+- `com.xtc.keyguard.earthquake.receiver.EarthquakeAlarmClockReceiver` [exported] actions=INIT_SUCCESS,UPDATE_LOCATION,CLOSE_UI
+- `com.xtc.systemui.statusbar.phone.BluetoothHelper$BluetoothConnectReceiver` [exported] actions=CONNECTION_STATE_CHANGED,STATE_CHANGED,MATE_ON
+- `com.android.systemui.screenshot.DoubleClickReceiver` [exported] actions=broadcast
+- `com.xtc.i3launcher.other.more.StartTargetActivityReceiver` [exported] actions=START_TARGET_ACTIVITY
+- `com.xtc.i3launcher.other.doubleTimeZone.widget.DoubleTimeZoneWidget` [exported] actions=APPWIDGET_UPDATE,WidgetProvider,data
+- `com.xtc.i3launcher.receiver.NoDisturbReceiver` [exported] actions=nodisturb
+- `com.xtc.i3launcher.receiver.OSTypeChangeReceiver` [exported] actions=ACTION_OS_TYPE_CHANGED
+- `com.xtc.initservice.receiver.PushStatusChangedReceiver` [exported] actions=push_info_changed
+- `com.xtc.keyguard.unlock.UnlockContentAlarmReceiver` [exported] actions=LOAD_UNLOCK_CONTENT
+- `com.xtc.i3launcher.other.appwidget.address.AddressWidgetProvider` [exported] actions=APPWIDGET_UPDATE,WidgetProvider,change
+- `com.xtc.i3launcher.module.inwater.InWaterBroadcastReceiver` [exported] actions=broadcast,broadcast
+- `com.xtc.i3launcher.receiver.TimeZoneChangeReceiver` [exported] actions=TIMEZONE_CHANGED,BOOT_COMPLETED
+- `com.xtc.i3launcher.receiver.BirthdayEntranceReceiver` [exported] actions=BIRTHDAY_ENTRANCE
+- `com.xtc.i3launcher.receiver.ContactHeadRefreshReceiver` [exported] actions=REFRESH_CONTACT_HEAD
+- `com.xtc.i3launcher.receiver.CheckAccountReceiver` [exported] actions=CHECK_ACCOUNT
+- `com.xtc.i3launcher.behavior.receiver.HeartbeatNetStatusReceiver` [exported] actions=trigger,CALL_ACTIVE
+- … 其余 25 个见 manifest.txt
+
+### provider（48）
+- 导出：44，其中无权限保护：41
+- `com.xtc.themelib.server.themeServer.ThemeServerProvider` [exported]
+- `com.xtc.web.core.provider.JumpContentProvider` [exported]
+- `com.xtc.bigdata.report.db.UserBehaviorProvider` [exported]
+- `com.xtc.dns.provider.HttpDnsContentProvider` [exported]
+- `com.xtc.xtcoco.EcFileProvider` [exported]
+- `com.xtc.http.bigdata.provider.HttpBigdataProvider` [exported]
+- `com.xtc.domain.provider.DomainConfigFileProvider` [exported]
+- `com.xtc.crash.CrashInitProvider`
+- `com.xtc.crash.CrashInitProvider`
+- `com.xtc.tts.provider.TTSSettingProvider` [exported]
+- `com.xtc.cardwidget.provider.XtcCardWidgetServerProvider` [exported]
+- `com.xtc.antiaddiction.anti.provider.TotalAntiAddictionConfigProvider` [exported]
+- `com.xtc.authoritymanage.provider.PersonalAuthProvider` [exported]
+- `com.xtc.authoritymanage.provider.AuthorityWhiteListProvider` [exported]
+- `com.xtc.authoritymanage.provider.OauthRelationProvider` [exported]
+- `com.xtc.gdprmanager.GdprDataProvider` [exported]
+- `com.xtc.modulemanager.provider.ModuleDataProvider` [exported]
+- `com.xtc.funmanager.provider.FunDataProvider` [exported]
+- `com.xtc.basedata.account.provider.SimCardLockStateProvider` [exported]
+- `com.xtc.basedata.account.provider.BaseDataProvider` [exported]
+- `com.xtc.basedata.account.provider.WatchAccountProvider` [exported]
+- `com.xtc.faceunlock.provider.QueryFaceDataProvider` [exported]
+- `com.xtc.i3launcher.provider.ServerTimeProvider` [exported]
+- `com.xtc.motion.MotionContentProvider` [exported, perm=READ_MOTION_STATE]
+- `com.xtc.sporthealth.legacy.HeartRateContentProvider` [exported]
+- `com.xtc.sporthealth.legacy.SportSummaryProvider` [exported]
+- `com.xtc.sporthealth.legacy.XtcSensorProvider` [exported]
+- `com.xtc.business.iot.provider.DeviceInfoProvider` [exported]
+- `com.xtc.contact.provider.OldLauncherContactForXWSProvider` [exported, perm=PROVIDER]
+- `com.xtc.initservice.other.mode.service.official_disable.data.AbnormalDisabledProvider` [exported]
+- `com.xtc.initservice.other.mode.service.official_disable.data.OfficialDisabledProvider` [exported]
+- `com.xtc.initservice.provider.watch.WatchDataProvider` [exported]
+- `com.xtc.initservice.provider.AppInfoProvider` [exported]
+- `com.xtc.clockwidget.provider.DialVersionProvider`
+- `com.xtc.clockwidget.provider.UserRankInfoProvider`
+- `com.xtc.systemui.statusbar.data.SystemUiProvider` [exported]
+- `com.xtc.i3launcher.other.pressure.provider.PressureDataProvider` [exported]
+- `com.xtc.i3launcher.assistant.provider.AssistantSwitchProvider` [exported]
+- `com.xtc.osweichat.provider.WeiChatCtaPermissionProvider` [exported]
+- `com.xtc.initservice.other.mode.provider.AccessibilityProvider` [exported]
+- `com.xtc.systemui.lockscreen.PasswordContentProvider` [exported, perm=UNLOCK_PASSWORD]
+- `com.xtc.i3launcher.module.apptransfer.AppDataProvider` [exported]
+- `com.xtc.i3launcher.assistant.provider.AssistantProvider` [exported]
+- `com.xtc.initservice.other.mode.provider.ModeDialWhiteProvider` [exported]
+- `com.xtc.i3launcher.module.apptransfer.AppProvider` [exported]
+- `com.xtc.i3launcher.provider.PresetIconProvider` [exported]
+- `com.xtc.i3launcher.provider.PresetIconAccountProvider` [exported]
+- `com.xtc.i3launcher.provider.SelfStartProvider` [exported]
+
+## 包结构（Top 25）
+- `com.xtc.i3launcher`：8330
+- `com.badlogic.gdx`：664
+- `com.xtc.initservice`：472
+- `kotlin.reflect.jvm`：403
+- `io.reactivex.internal`：321
+- `com.google.android`：285
+- `com.xtc.im`：217
+- `com.j256.ormlite`：179
+- `kotlinx.coroutines.flow`：150
+- `com.xtc.web`：135
+- `com.xtc.ui`：124
+- `com.xtc.ultraframework`：108
+- `com.xtc.clockwidget`：102
+- `com.xtc.systemui`：100
+- `com.xtc.cardwidget`：97
+- `com.xtc.common`：83
+- `com.xtc.watchfaceformat`：76
+- `androidx.appcompat.widget`：75
+- `com.google.gson`：73
+- `androidx.core.view`：72
+- `com.xtc.shareapi`：67
+- `androidx.transition`：62
+- `kotlinx.coroutines.channels`：60
+- `com.xtc.keyguard`：59
+- `androidx.annotation`：57
+
+## 关注类（按名字命中支付/安全/上传/安装/连接等关键词，前 60）
+- `androidx.appcompat.widget.ShareActionProvider`
+- `androidx.constraintlayout.motion.widget.DesignTool`
+- `androidx.core.content.ContentProviderCompat`
+- `androidx.core.content.FileProvider`
+- `androidx.core.location.LocationCompat`
+- `androidx.core.location.LocationKt`
+- `androidx.core.location.LocationManagerCompat`
+- `androidx.core.net.DatagramSocketWrapper`
+- `androidx.core.os.CancellationSignal`
+- `androidx.core.provider.FontProvider`
+- `androidx.core.view.ActionProvider`
+- `androidx.core.view.ViewPropertyAnimatorUpdateListener`
+- `androidx.core.view.accessibility.AccessibilityNodeProviderCompat`
+- `androidx.core.view.accessibility.AccessibilityRecordCompat`
+- `androidx.fragment.app.BackStackRecord`
+- `androidx.lifecycle.HasDefaultViewModelProviderFactory`
+- `androidx.lifecycle.ViewModelProvider`
+- `androidx.loader.content.AsyncTaskLoader`
+- `androidx.loader.content.ModernAsyncTask`
+- `androidx.recyclerview.widget.AdapterListUpdateCallback`
+- `androidx.recyclerview.widget.AsyncDifferConfig`
+- `androidx.recyclerview.widget.AsyncListDiffer`
+- `androidx.recyclerview.widget.AsyncListUtil`
+- `androidx.recyclerview.widget.BatchingListUpdateCallback`
+- `androidx.recyclerview.widget.ListUpdateCallback`
+- `com.alibaba.android.mnnkit.monitor.LogInfo`
+- `com.alibaba.android.mnnkit.monitor.MNNMonitor`
+- `com.android.keyguard.KeyguardPasswordLockDisableView`
+- `com.android.keyguard.KeyguardPasswordLockView`
+- `com.android.keyguard.KeyguardRootView`
+- `com.android.systemui.screenshot.ScreenshotShareActivity`
+- `com.android.systemui.screenshot.ScreenshotTipLayout`
+- `com.android.systemui.screenshot.TakeScreenshotService`
+- `com.badlogic.gdx.assets.loaders.AsynchronousAssetLoader`
+- `com.badlogic.gdx.assets.loaders.SynchronousAssetLoader`
+- `com.badlogic.gdx.audio.AudioRecorder`
+- `com.badlogic.gdx.backends.android.AndroidAudioRecorder`
+- `com.badlogic.gdx.backends.android.AndroidClipboard`
+- `com.badlogic.gdx.graphics.Camera`
+- `com.badlogic.gdx.graphics.OrthographicCamera`
+- `com.badlogic.gdx.graphics.PerspectiveCamera`
+- `com.badlogic.gdx.graphics.g3d.RenderableProvider`
+- `com.badlogic.gdx.graphics.g3d.decals.CameraGroupStrategy`
+- `com.badlogic.gdx.graphics.g3d.utils.BaseShaderProvider`
+- `com.badlogic.gdx.graphics.g3d.utils.CameraInputController`
+- `com.badlogic.gdx.graphics.g3d.utils.DefaultShaderProvider`
+- `com.badlogic.gdx.graphics.g3d.utils.DepthShaderProvider`
+- `com.badlogic.gdx.graphics.g3d.utils.FirstPersonCameraController`
+- `com.badlogic.gdx.graphics.g3d.utils.ShaderProvider`
+- `com.badlogic.gdx.graphics.g3d.utils.TextureProvider`
+- `com.badlogic.gdx.net.NetJavaServerSocketImpl`
+- `com.badlogic.gdx.net.NetJavaSocketImpl`
+- `com.badlogic.gdx.net.ServerSocket`
+- `com.badlogic.gdx.net.ServerSocketHints`
+- `com.badlogic.gdx.net.Socket`
+- `com.badlogic.gdx.net.SocketHints`
+- `com.badlogic.gdx.utils.Clipboard`
+- `com.badlogic.gdx.utils.GdxNativesLoader`
+- `com.badlogic.gdx.utils.async.AsyncExecutor`
+- `com.badlogic.gdx.utils.async.AsyncResult`
+

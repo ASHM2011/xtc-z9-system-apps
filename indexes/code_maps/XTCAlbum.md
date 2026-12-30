@@ -1,0 +1,178 @@
+# CODE_MAP · XTCAlbum
+
+- 包名：`com.xtc.album`
+- 版本：`1.2.83.Develop_AW_Album_J304_Gf39631c` ｜ 应用名：相册
+- 源码目录：`sys/XTCAlbum/sources`
+- java 文件数：10084
+
+## 入口 / 组件
+- **LAUNCHER Activity**：`com.xtc.album.activity.AlbumActivity`
+
+### activity（28）
+- 导出：14，其中无权限保护：14
+- `com.xtc.web.core.jump.JumpManager` [exported]
+- `com.xtc.web.client.activity.WebViewActivity` [exported] actions=browser
+- `com.xtc.ui.widget.selfstart.SelfStartActivity`
+- `com.xtc.ui.widget.privacy.PrivacyUriActivity`
+- `com.baidu.oauth.sdk.view.WebViewActivity`
+- `com.xtc.architecture.mvp.PermissionListActivity`
+- `usecase.activity.LowImageEnhanceActivity`
+- `com.xtc.share.activity.ShareActivity` [exported]
+- `com.xtc.album.activity.AboutBaiduCloudActivity`
+- `com.xtc.album.activity.CloudSettingActivity`
+- `com.xtc.album.activity.BaiduLoginActivity`
+- `usecase.activity.AlbumOperationActivity` [exported] actions=operation
+- `usecase.beautify.PortraitBeautifyResultActivity`
+- `usecase.beautify.PortraitBeautifyLoadingActivity`
+- `usecase.activity.BurstCaptureActivity` [exported]
+- `usecase.activity.AICreateActivity` [exported]
+- `com.xtc.filter.produce.activity.BaseDownLoadImageActivity`
+- `com.xtc.filter.produce.activity.SelectStyleActivity`
+- `usecase.activity.ImagePreviewActivity` [exported]
+- `usecase.activity.AlbumPuzzleSelectActivity` [exported]
+- `usecase.activity.VideoToGifActivity` [exported]
+- `usecase.activity.VariableSlowActivity` [exported]
+- `usecase.activity.AlbumDetailActivity` [exported]
+- `usecase.activity.AlbumEditActivity` [exported]
+- `com.xtc.album.activity.MediaPreviewActivity` [exported] actions=preview
+- `com.xtc.album.activity.AboutAlbumActivity`
+- `com.xtc.compliance.privacy.view.CompliancePrivacyActivity` actions=ACTION_PRIVACY_ACTIVITY
+- `com.xtc.album.activity.AlbumActivity` [exported] actions=GET_CONTENT,GET_CONTENT,MainPage
+
+### service（24）
+- 导出：10，其中无权限保护：9
+- `com.xtc.bigdata.collector.exception.CrashIntentService`
+- `com.xtc.downloadlib.service.NetworkMonitorService` [exported]
+- `com.xtc.album.nsfw.rollback.service.AlbumNsfwRollBackService`
+- `com.xtc.album.nsfw.recognize.service.AlbumNsfwRecognizeService`
+- `com.baidu.netdisk.upload.service.NetdiskJobServiceMirroring2` [perm=BIND_JOB_SERVICE]
+- `com.baidu.netdisk.upload.service.NetdiskServiceMirroring2`
+- `com.baidu.netdisk.upload.service.NetdiskJobServiceMirroring1` [perm=BIND_JOB_SERVICE]
+- `com.baidu.netdisk.upload.service.NetdiskServiceMirroring1`
+- `com.baidu.netdisk.upload.service.NetdiskService`
+- `com.baidu.netdisk.upload.service.NetdiskJobService` [perm=BIND_JOB_SERVICE]
+- `com.xtc.afterprocessing.dispatch.AfterProcessService`
+- `com.xtc.afterprocessing.startService.StartAfterProcessService` [exported] actions=ACTION_START_AFTER_PROCESS_SERVICE
+- `com.xtc.cloud.service.StartCloudAlbumService` [exported] actions=ACTION_START_CLOUD_ALBUM_SERVICE
+- `com.xtc.cloud.dispatch.service.CloudAlbumService`
+- `com.xtc.album.VoiceAssistant.AlbumVoiceAssistantService` [exported] actions=directive
+- `usecase.albumWidget.UpdateService`
+- `com.xtc.album.server.StartAlbumNSFWService` [exported, perm=START_ALBUM_NSFW] actions=ACTION_START_ALBUM_NSFW_SERVICE
+- `com.xtc.album.server.AlbumInitService` [exported]
+- `com.xtc.data.server.LocationService` [exported] actions=location
+- `usecase.lowImageEnhance.serve.SyncLowImageEnhanceService` [exported] actions=album
+- `usecase.ai.serve.SyncAICreatingService` [exported] actions=album
+- `com.xtc.album.forbid.AlbumForbidService`
+- `com.xtc.filter.produce.resource.manager.ResourceDownloadService`
+- `com.xtc.data.aidl.AlbumDataService` [exported] actions=AlbumDataService
+
+### receiver（6）
+- 导出：6，其中无权限保护：6
+- `com.xtc.bigdata.monitor.receiver.MonitorStartReceiver` [exported] actions=watchdogs,ACTION_CHANGE_REGION
+- `com.xtc.xtcoco.CodeCoverageReceiver` [exported] actions=ec
+- `com.xtc.album.receiver.AlbumImReceiver` [exported] actions=data
+- `usecase.albumWidget.AlbumWidgetProvider` [exported] actions=APPWIDGET_UPDATE,WidgetProvider,ACTION_NEGATIVE_FRAGMENT_IS_SHOW
+- `usecase.receiver.AlbumCommonReceiver` [exported] actions=data
+- `com.xtc.album.receiver.PowerOnReceiver` [exported] actions=BOOT_COMPLETED,FIRST_BIND_WATCH
+
+### provider（9）
+- 导出：4，其中无权限保护：4
+- `com.xtc.web.core.provider.JumpContentProvider` [exported]
+- `com.baidu.netdisk.backup.db.provider.BackupProvider`
+- `com.baidu.netdisk.stats.storage.db.StatsProvider`
+- `com.baidu.netdisk.component.base.provider.FileSystemProviderMirroring2`
+- `com.baidu.netdisk.component.base.provider.FileSystemProviderMirroring1`
+- `com.baidu.netdisk.component.base.provider.FileSystemProvider`
+- `com.xtc.dns.provider.HttpDnsContentProvider` [exported]
+- `com.xtc.cloud.extend.CloudAlbumProvider` [exported]
+- `com.xtc.album.provider.ScreenshotProvide` [exported]
+
+## 包结构（Top 25）
+- `kotlin.reflect.jvm`：862
+- `com.baidu.netdisk`：518
+- `com.xtc.album`：359
+- `org.apache.commons`：329
+- `com.bumptech.glide`：288
+- `com.xtc.ui`：282
+- `com.googlecode.mp4parser`：221
+- `com.j256.ormlite`：179
+- `com.alibaba.fastjson`：172
+- `kotlinx.coroutines.flow`：166
+- `rx.internal.operators`：163
+- `com.xtc.filter`：160
+- `com.google.protobuf`：151
+- `com.qiniu.android`：151
+- `kotlinx.coroutines`：138
+- `com.xtc.web`：135
+- `org.conscrypt`：123
+- `com.xtc.cloud`：118
+- `com.google.android`：115
+- `com.coremedia.iso`：114
+- `org.mp4parser.aspectj`：113
+- `com.airbnb.lottie`：108
+- `com.xtc.utils`：108
+- `com.xtc.bigdata`：105
+- `kotlin.collections`：100
+
+## 关注类（按名字命中支付/安全/上传/安装/连接等关键词，前 60）
+- `androidx.appcompat.widget.ShareActionProvider`
+- `androidx.asynclayoutinflater.view.AsyncLayoutInflater`
+- `androidx.core.content.ContentProviderCompat`
+- `androidx.core.content.FileProvider`
+- `androidx.core.location.LocationCompat`
+- `androidx.core.location.LocationManagerCompat`
+- `androidx.core.net.DatagramSocketWrapper`
+- `androidx.core.os.CancellationSignal`
+- `androidx.core.provider.FontProvider`
+- `androidx.core.view.ActionProvider`
+- `androidx.core.view.ViewPropertyAnimatorUpdateListener`
+- `androidx.core.view.accessibility.AccessibilityNodeProviderCompat`
+- `androidx.core.view.accessibility.AccessibilityRecordCompat`
+- `androidx.fragment.app.BackStackRecord`
+- `androidx.lifecycle.HasDefaultViewModelProviderFactory`
+- `androidx.lifecycle.ViewModelProvider`
+- `androidx.lifecycle.ViewModelProviderKt`
+- `androidx.loader.content.AsyncTaskLoader`
+- `androidx.loader.content.ModernAsyncTask`
+- `androidx.recyclerview.widget.AdapterListUpdateCallback`
+- `androidx.recyclerview.widget.AsyncDifferConfig`
+- `androidx.recyclerview.widget.AsyncListDiffer`
+- `androidx.recyclerview.widget.AsyncListUtil`
+- `androidx.recyclerview.widget.BatchingListUpdateCallback`
+- `androidx.recyclerview.widget.ListUpdateCallback`
+- `bean.CameraEmoticonBean`
+- `com.alibaba.android.mnnkit.monitor.LogInfo`
+- `com.alibaba.android.mnnkit.monitor.MNNMonitor`
+- `com.alibaba.fastjson.parser.JSONToken`
+- `com.alibaba.fastjson.parser.deserializer.ExtraTypeProvider`
+- `com.alibaba.fastjson.serializer.ASMSerializerFactory`
+- `com.alibaba.fastjson.support.jaxrs.FastJsonProvider`
+- `com.aliyun.sls.android.sdk.core.AsyncTask`
+- `com.aliyun.sls.android.sdk.core.auth.CredentialProvider`
+- `com.aliyun.sls.android.sdk.core.auth.FederationToken`
+- `com.aliyun.sls.android.sdk.core.auth.HmacSHA1Signature`
+- `com.aliyun.sls.android.sdk.core.auth.PlainTextAKSKCredentialProvider`
+- `com.aliyun.sls.android.sdk.core.auth.StsTokenCredentialProvider`
+- `com.arthenica.mobileffmpeg.AsyncFFmpegExecuteTask`
+- `com.arthenica.mobileffmpeg.AsyncFFprobeExecuteTask`
+- `com.arthenica.mobileffmpeg.AsyncGetMediaInformationTask`
+- `com.arthenica.mobileffmpeg.CameraSupport`
+- `com.arthenica.mobileffmpeg.Signal`
+- `com.baidu.bdhttpdns.BDHttpDns`
+- `com.baidu.cesium.provider.SyncProvider`
+- `com.baidu.netdisk.IBackupFile`
+- `com.baidu.netdisk.IUploadListener`
+- `com.baidu.netdisk.account.AccountApi`
+- `com.baidu.netdisk.account.AccountLevel`
+- `com.baidu.netdisk.account.AccountUtils`
+- `com.baidu.netdisk.account.BindAccountResponse`
+- `com.baidu.netdisk.account.constant.AccountErrorCode`
+- `com.baidu.netdisk.account.io.model.AccountThirdInfo`
+- `com.baidu.netdisk.backup.BackupConfig`
+- `com.baidu.netdisk.backup.BackupInfo`
+- `com.baidu.netdisk.backup.IBackupListener`
+- `com.baidu.netdisk.backup.constant.BackupType`
+- `com.baidu.netdisk.backup.constant.DocumentBackupType`
+- `com.baidu.netdisk.backup.db.provider.BackupProvider`
+- `com.baidu.netdisk.backup.model.BackupState`
+

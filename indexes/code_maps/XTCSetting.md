@@ -1,0 +1,211 @@
+# CODE_MAP · XTCSetting
+
+- 包名：`com.xtc.setting`
+- 版本：`14.6.10.Develop_Qcom_AW_Setting_J1163_G874330e92` ｜ 应用名：手表设置
+- 源码目录：`sys/XTCSetting/sources`
+- java 文件数：6381
+
+## 入口 / 组件
+- **LAUNCHER Activity**：`com.xtc.setting.module.spacemanage.view.SpaceManageActivity`, `com.xtc.setting.module.dial.activity.DialActivity`, `com.xtc.setting.module.binding.MainActivity`, `com.xtc.setting.module.home.view.HomeStaticActivity`
+
+### activity（157）
+- 导出：50，其中无权限保护：50
+- `com.xtc.web.core.jump.JumpManager` [exported]
+- `com.xtc.web.client.activity.WebViewActivity` [exported] actions=browser
+- `com.xtc.ui.widget.selfstart.SelfStartActivity`
+- `com.xtc.ui.widget.privacy.PrivacyUriActivity`
+- `com.xtc.architecture.mvp.PermissionListActivity`
+- `com.xtc.resource.web.WebViewActivity` [exported]
+- `com.xtc.setting.system.ResetDataBindForbidTipActivity`
+- `com.xtc.setting.system.ResetDataBindForbidActivity`
+- `com.xtc.setting.module.wifiv3.view.WifiAssistantActivity`
+- `com.xtc.setting.accessibility.gesture.view.GestureTeachingActivity`
+- `com.xtc.setting.accessibility.gesture.view.GestureHandSelectActivity`
+- `com.xtc.setting.accessibility.gesture.view.GestureWearActivity`
+- `com.xtc.setting.fontsize.acc.AccFontSizeSettingActivity`
+- `com.xtc.setting.fontsize.FontSizeSettingActivity`
+- `com.xtc.setting.module.lockscreen.view.PasswordHelpActivity`
+- `com.xtc.setting.accessibility.gesture.view.GestureActivity` [exported] actions=GESTURE_SETTING
+- `com.xtc.setting.display.aod.AodModeSelectActivity`
+- `com.xtc.setting.display.aod.AodDisplayActivity`
+- `com.xtc.setting.module.pay.notification.view.PayTipActivity`
+- `com.xtc.setting.module.pay.notification.view.ContactsActivity`
+- `com.xtc.setting.module.pay.notification.view.PayNotificationActivity` [exported]
+- `com.xtc.setting.module.bluetooth.view.NumberInputActivity`
+- `com.xtc.setting.module.cloudservice.CloudServiceForbidActivity`
+- `com.xtc.setting.accessibility.autoanswer.view.AutoAnswerActivity`
+- `com.xtc.setting.accessibility.autoanswer.view.OpenAutoAnsSwitchActivity`
+- `com.xtc.setting.accessibility.WlanAssistantActivity`
+- `com.xtc.setting.module.wifiv3.view.ConfirmSwitchMobileNetActivity`
+- `com.xtc.setting.module.pay.PayActivity` [exported]
+- `com.xtc.setting.accessibility.screenrecord.ScreenRecordSettingsActivity` [exported] actions=SCREEN_RECORD
+- `com.xtc.setting.wifi.WifiAppSettingActivity`
+- `com.xtc.setting.deviceinfo.OSInfoActivity`
+- `com.xtc.setting.deviceinfo.ICPCodeActivity`
+- `com.xtc.setting.deviceinfo.AboutWatchSetting`
+- `com.xtc.setting.deviceinfo.PrivacyInfoActivity`
+- `com.xtc.setting.deviceinfo.AuthInfoActivity`
+- `com.xtc.setting.deviceinfo.DeviceInfoActivity`
+- `com.xtc.setting.system.ResetDataActivity`
+- `com.xtc.setting.system.RecoveryActivity` [exported] actions=deeplink
+- `com.xtc.setting.sound.system.ClickSoundActivity`
+- `com.xtc.setting.sound.system.ScrollToneActivity`
+- `com.xtc.setting.sound.ring.view.SystemSoundActivity`
+- `com.xtc.setting.network.mobile.BindMobileNetworkActivity` [exported] actions=WIRELESS_SETTINGS,directive
+- `com.xtc.setting.accessibility.accessibleuse.view.ContrastActivity`
+- `com.xtc.setting.accessibility.accessibleuse.view.ScreenReadingVoiceAdjustActivity` [exported] actions=SCREEN_READING_VOLUME_SETTINGS
+- `com.xtc.setting.accessibility.accessibleuse.view.ScreenReadingActivity`
+- `com.xtc.setting.accessibility.accessibleuse.view.AssistedAccessActivity`
+- `com.xtc.setting.accessibility.accessibleuse.view.AccessibilityUseActivity`
+- `com.xtc.setting.accessibility.BindAccessibilityActivity` [exported] actions=NFC_SETTINGS,directive
+- `com.xtc.setting.module.authoritymanage.view.NotificationAccessActivity` [exported] actions=NOTIFICATION_POLICY_ACCESS_SETTINGS
+- `com.xtc.setting.module.authoritymanage.view.SysPermissionActivity` [exported] actions=MANAGE_WRITE_SETTINGS
+- `com.xtc.setting.module.secretcode.view.activity.LanguageActivity`
+- `com.xtc.setting.module.secretcode.view.activity.SnapshotTestActivity`
+- `com.xtc.setting.module.secretcode.view.activity.OfflineOtaActivity`
+- `com.xtc.setting.module.secretcode.view.activity.LoopPictureActivity` [exported] actions=IMEI
+- `com.xtc.setting.deviceinfo.ImeiActivity` [exported] actions=IMEI
+- `com.xtc.setting.module.secretcode.view.activity.AbroadExpCollectActivity`
+- `com.xtc.setting.module.secretcode.view.activity.CopyrightActivity`
+- `com.xtc.setting.inputmethod.InputMethodSettingActivity` [exported] actions=directive
+- `com.xtc.setting.development.DevSystemDateActivity`
+- `com.xtc.setting.development.DevSystemTimeActivity`
+- … 其余 97 个见 manifest.txt
+
+### service（10）
+- 导出：7，其中无权限保护：6
+- `com.xtc.bigdata.collector.exception.CrashIntentService`
+- `com.xtc.setting.module.spacemanage.service.DiskInfoAnalyzeService`
+- `com.xtc.setting.module.opendata.OpenDataApiService` [exported] actions=service
+- `com.xtc.setting.module.opendata.OpenDataService` [exported] actions=service
+- `com.xtc.setting.module.personalcentre.module.authdialog.ThirdAuthService` [exported] actions=service
+- `com.xtc.cta.CtaAuthPermissionService` [exported] actions=PACKAGE_CHANGE,START_AUTH
+- `com.xtc.setting.sound.ring.service.RingModeAndVolumeService` actions=RingModeAndVolumeService
+- `com.xtc.setting.sound.ring.service.AppRingModeService` [exported] actions=AppRingModeService
+- `com.xtc.setting.module.wifiv3.SettingsWifiService` [exported, perm=WIFI_CONFIG] actions=WiFiService
+- `com.xtc.setting.systemui.service.VoiceAdjustService` [exported] actions=directive
+
+### receiver（20）
+- 导出：16，其中无权限保护：16
+- `com.xtc.bigdata.monitor.receiver.MonitorStartReceiver` [exported] actions=watchdogs,ACTION_CHANGE_REGION
+- `com.xtc.xtcoco.CodeCoverageReceiver` [exported] actions=ec
+- `com.xtc.setting.receiver.PowerConnectStateReceiver` actions=ACTION_POWER_CONNECTED,ACTION_POWER_DISCONNECTED
+- `com.xtc.setting.receiver.CodeCoverageReceiver` [exported] actions=ec
+- `com.xtc.setting.receiver.PushReceiver` actions=data
+- `com.xtc.setting.module.wifiv3.SettingsWifiBgReceiver` [exported] actions=AUTO_ENABLE_WIFI,AUTO_ENABLE_WIFI_BY_USER,NETWORK_CONDITIONS_MEASURED
+- `com.xtc.cta.CtaReceiver` [exported] actions=FIRST_BIND_WATCH,confirm_app_permission_action
+- `com.xtc.setting.module.authoritymanage.receiver.HeartBeatReceiver` [exported] actions=heartbeat_success
+- `com.xtc.setting.module.secretcode.receiver.LoopPictureSwitchReceiver` [exported] actions=moudleswitch
+- `com.xtc.setting.module.dial.receiver.LoopPictureSwitchReceiver` [exported] actions=moudleswitch
+- `com.xtc.setting.module.secretcode.receiver.SecretCodeReceiver` actions=SECRET_CODE
+- `com.xtc.setting.module.dial.receiver.LoopPictureSwitchReceiver` [exported] actions=moudleswitch
+- `com.xtc.setting.receiver.VolumeAdjustReceiver` [exported] actions=adjust
+- `com.xtc.setting.receiver.RoamingStatusReceiver` [exported] actions=switchstatus
+- `com.xtc.setting.receiver.KeyguardReceiver` [perm=MODIFY_KEYGUARD] actions=ACTION_RESET_KEYGUARD
+- `com.xtc.setting.receiver.AirPlaneStatusReceiver` [exported] actions=AIRPLANE_MODE
+- `com.xtc.setting.receiver.TrafficControlReceiver` [exported] actions=NETWORK_POLICY_LIMIT,OPEN_LOW_POWER_STATE,CLOSE_LOW_POWER_STATE
+- `com.xtc.setting.receiver.FunDataInitCompleteReceiver` [exported] actions=FUN_DATA_INIT_COMPLETE
+- `com.xtc.setting.receiver.AlarmReceiver` [exported] actions=CLOSE_WIFI,CLOSE_BLE,bigdata
+- `com.xtc.setting.receiver.BluetoothReceiver` [exported] actions=BOND_STATE_CHANGED,PAIRING_REQUEST,PAIRING_CANCEL
+
+### provider（9）
+- 导出：9，其中无权限保护：9
+- `com.xtc.web.core.provider.JumpContentProvider` [exported]
+- `com.xtc.dns.provider.HttpDnsContentProvider` [exported]
+- `com.xtc.setting.util.WatchIdHashCodeProvider` [exported]
+- `com.xtc.setting.accessibility.gesture.provider.GestureProvider` [exported]
+- `com.xtc.setting.sound.ring.provider.ChargingRingProvider` [exported]
+- `com.xtc.setting.module.bluetooth.provider.BleProvider` [exported]
+- `com.xtc.setting.module.takephotomode.provier.KeyPhotoSettingProvider` [exported] actions=provider
+- `com.xtc.setting.server.VersionProvider` [exported]
+- `com.xtc.setting.provider.SettingsProvider` [exported]
+
+## 包结构（Top 25）
+- `b.i.t`：456
+- `com.xtc.setting`：431
+- `com.xtc.ui`：262
+- `b.b.a`：258
+- `b.f.a`：214
+- `com.j256.ormlite`：159
+- `b.a.a`：150
+- `com.xtc.web`：135
+- `j.q.b`：129
+- `kotlinx.coroutines.flow`：117
+- `d.b`：115
+- `b.c.a`：114
+- `b.e.a`：108
+- `com.xtc.ultraframework`：108
+- `b.i.v`：98
+- `com.xtc.bigdata`：92
+- `com.xtc.httplib`：91
+- `com.xtc.im`：85
+- `h.c.a`：83
+- `androidx.appcompat.widget`：75
+- `com.google.gson`：73
+- `c.g1`：67
+- `androidx.lifecycle`：64
+- `androidx.core.view`：61
+- `j.q.e`：59
+
+## 关注类（按名字命中支付/安全/上传/安装/连接等关键词，前 60）
+- `androidx.appcompat.widget.ShareActionProvider`
+- `androidx.constraintlayout.motion.widget.DesignTool`
+- `androidx.core.content.ContentProviderCompat`
+- `androidx.core.content.FileProvider`
+- `androidx.core.location.LocationManagerCompat`
+- `androidx.core.net.DatagramSocketWrapper`
+- `androidx.core.os.CancellationSignal`
+- `androidx.core.provider.FontProvider`
+- `androidx.core.view.ActionProvider`
+- `androidx.core.view.ViewPropertyAnimatorUpdateListener`
+- `androidx.core.view.accessibility.AccessibilityNodeProviderCompat`
+- `androidx.core.view.accessibility.AccessibilityRecordCompat`
+- `androidx.fragment.app.BackStackRecord`
+- `androidx.lifecycle.HasDefaultViewModelProviderFactory`
+- `androidx.lifecycle.ViewModelProvider`
+- `androidx.loader.content.AsyncTaskLoader`
+- `androidx.loader.content.ModernAsyncTask`
+- `androidx.recyclerview.widget.AdapterListUpdateCallback`
+- `androidx.recyclerview.widget.AsyncDifferConfig`
+- `androidx.recyclerview.widget.AsyncListDiffer`
+- `androidx.recyclerview.widget.AsyncListUtil`
+- `androidx.recyclerview.widget.BatchingListUpdateCallback`
+- `androidx.recyclerview.widget.ListUpdateCallback`
+- `com.google.gson.internal.PreJava9DateFormatProvider`
+- `com.google.gson.reflect.TypeToken`
+- `com.google.gson.stream.JsonToken`
+- `com.googlecode.mp4parser.authoring.tracks.CencEncryptingTrackImpl`
+- `com.j256.ormlite.stmt.PreparedUpdate`
+- `com.j256.ormlite.stmt.UpdateBuilder`
+- `com.j256.ormlite.stmt.mapped.MappedUpdate`
+- `com.j256.ormlite.stmt.mapped.MappedUpdateId`
+- `com.tencent.mmkv.MMKVContentProvider`
+- `com.xtc.anim.alphaplayer.IMonitor`
+- `com.xtc.assistantapi.custom.message.ClickLinkPayload`
+- `com.xtc.assistantapi.custom.message.RecoverClickLinkPayload`
+- `com.xtc.assistantapi.message.Payload`
+- `com.xtc.assistantapi.message.PayloadConfig`
+- `com.xtc.bigdata.collector.encapsulation.entity.event.MonitorURLEvent`
+- `com.xtc.bigdata.common.utils.AbsAsyncBroadcastReceiver`
+- `com.xtc.bigdata.common.utils.ExecutorProvider`
+- `com.xtc.bigdata.monitor.anr.ANRMonitor`
+- `com.xtc.bigdata.monitor.anr.LooperMonitor`
+- `com.xtc.bigdata.monitor.performance.PerfMonitor`
+- `com.xtc.bigdata.monitor.receiver.MonitorStartReceiver`
+- `com.xtc.cta.AbsAsyncService`
+- `com.xtc.dns.provider.HttpDnsContentProvider`
+- `com.xtc.httplib.annotation.NoNeedToken`
+- `com.xtc.httplib.annotation.ShutdownLocationAllow`
+- `com.xtc.httplib.auth.HttpTokenExpireManager`
+- `com.xtc.httplib.bean.EncryptData`
+- `com.xtc.httplib.confupdate.ConfUpdatesInfoManager`
+- `com.xtc.httplib.confupdate.HttpConfUpdate`
+- `com.xtc.httplib.constant.HttpTokenState`
+- `com.xtc.httplib.constant.RsaEncryptType`
+- `com.xtc.httplib.okhttp.ConfUpdateInterceptor`
+- `com.xtc.httplib.okhttp.LogInterceptor`
+- `com.xtc.httplib.okhttp.MonitorInterceptor`
+- `com.xtc.httplib.okhttp.OnHttpSuccessMonitorListener`
+- `com.xtc.httplib.okhttp.ShutdownLocationInterceptor`
+- `com.xtc.httplib.rxadapter.HttpTokenExpireException`
+

@@ -1,0 +1,201 @@
+# CODE_MAP · XTCSelfTest
+
+- 包名：`com.xtc.selftest`
+- 版本：`2026090906-173423` ｜ 应用名：SelfTest
+- 源码目录：`sys/XTCSelfTest/sources`
+- java 文件数：3238
+
+## 入口 / 组件
+- LAUNCHER Activity：无（系统服务型/无界面，或静态注册被剥离）
+
+### activity（184）
+- 导出：5，其中无权限保护：5
+- `com.xtc.selftest.crown.CrownCalibrateActivity`
+- `com.xtc.selftest.crown.CrownTestActivity`
+- `com.xtc.selftest.autoctrl.GPSAutoCtrlActivity`
+- `com.xtc.selftest.autoctrl.BluetoothAutoCtrlActivity`
+- `com.xtc.selftest.autoctrl.WifiAutoCtrlActivity`
+- `com.xtc.selftest.autoctrl.CallAutoCtrlActivity`
+- `com.xtc.selftest.autoctrl.VideoAutoCtrlActivity`
+- `com.xtc.selftest.autoctrl.PictureAutoCtrlActivity`
+- `com.xtc.selftest.autoctrl.NFCAutoCtrlActivity`
+- `com.xtc.selftest.autoctrl.StorageAutoCtrlActivity`
+- `com.xtc.selftest.autoctrl.TemperatureAutoCtrlActivity`
+- `com.xtc.selftest.autoctrl.HallAutoCtrlActivity`
+- `com.xtc.selftest.autoctrl.AirPressureAutoCtrlActivity`
+- `com.xtc.selftest.autoctrl.MagneticAutoCtrlActivity`
+- `com.xtc.selftest.autoctrl.GyroscopeAutoCtrlActivity`
+- `com.xtc.selftest.autoctrl.AccelerometerAutoCtrlActivity`
+- `com.xtc.selftest.autoctrl.GravityAutoCtrlActivity`
+- `com.xtc.selftest.autoctrl.BatteryAutoCtrlActivity`
+- `com.xtc.selftest.aging.WifiSwitchAgingTestActivity`
+- `com.xtc.selftest.aging.BluetoothSwitchAgingTestActivity`
+- `com.xtc.selftest.aging.SleepWakeupAgingTestActivity`
+- `com.xtc.selftest.aging.EMMCRWAgingTestActivity`
+- `com.xtc.selftest.aging.DDRAgingTestActivity`
+- `com.xtc.selftest.aging.AutoRebootAgingTestActivity`
+- `com.xtc.selftest.aging.GyroscopeMagneticAgingTestActivity`
+- `com.xtc.selftest.aging.CameraOisAgingTestActivity`
+- `com.xtc.selftest.aging.CameraFocusAgingTestActivity`
+- `com.xtc.selftest.aging.CameraSwitchAgingTestActivity`
+- `com.xtc.selftest.aging.CameraRecordingAgingTestActivity`
+- `com.xtc.selftest.aging.CameraCaptureAgingTestActivity`
+- `com.xtc.selftest.aging.PpgRecordPresAgingTestActivity`
+- `com.xtc.selftest.aging.AudioRecordingAgingTestActivity`
+- `com.xtc.selftest.aging.DisplaySpeakerVibratorAgingTestActivity`
+- `com.xtc.selftest.aging.AutoAgingTestActivity`
+- `com.xtc.selftest.sensor.mcu.BcmTestActivity`
+- `com.xtc.selftest.sensor.mcu.EscBurnTestActivity`
+- `com.xtc.selftest.sensor.mcu.EscAdspTestActivity`
+- `com.xtc.selftest.sensor.mcu.McuGestureActivity`
+- `com.xtc.selftest.sensor.mcu.AdspTestActivity`
+- `com.xtc.selftest.sensor.mcu.McuListActivity`
+- `com.xtc.selftest.sensor.mcu.McuStateSwitchActivity`
+- `com.xtc.selftest.sensor.mcu.McuLocationActivity`
+- `com.xtc.selftest.others.powerprofile.TestHistoryActivity`
+- `com.xtc.selftest.others.SingleItemTestActivity`
+- `com.xtc.selftest.others.PowerKeyTestActivity`
+- `com.xtc.selftest.others.RebootActivity`
+- `com.xtc.selftest.others.RestoreFactorySettingsActivity`
+- `com.xtc.selftest.others.KeepProgramAliveSettingActivity`
+- `com.xtc.selftest.others.AgingTestActivity`
+- `com.xtc.selftest.settings.BatchAgingTestActivity`
+- `com.xtc.selftest.settings.RestoreBindNumberActivity`
+- `com.xtc.selftest.settings.NetworkSettingsActivity`
+- `com.xtc.selftest.settings.ControlSettingsActivity`
+- `com.xtc.selftest.mobilephone.ModemCatActivity`
+- `com.xtc.selftest.settings.DownloadFirmwareSettingsActivity`
+- `com.xtc.selftest.settings.DebugSettingsActivity`
+- `com.xtc.selftest.information.OTGInfoActivity`
+- `com.xtc.selftest.information.VersionInfoActivity`
+- `com.xtc.selftest.information.BarcodeInfoActivity`
+- `com.xtc.selftest.information.RTCInfoActivity`
+- … 其余 124 个见 manifest.txt
+
+### activity-alias（5）
+- 导出：5，其中无权限保护：5
+- `com.xtc.selftest.ui.NetworkSettingsActivity` [exported]
+- `com.xtc.selftest.ui.ControllerActivity` [exported]
+- `com.xtc.selftest.ui.DebugActivity` [exported]
+- `com.xtc.selftest.ui.CompatibleTestModeActivity` [exported]
+- `com.xtc.selftest.ui.STHomeActivity` [exported]
+
+### service（16）
+- 导出：1，其中无权限保护：1
+- `com.xtc.selftest.XtcDiagManagerService`
+- `com.xtc.selftest.health.HealthDataService` actions=HealthData
+- `com.xtc.selftest.autoctrl.AutoCtrlService`
+- `com.xtc.selftest.settings.KeepSystemAwakeService`
+- `com.xtc.selftest.bluetoothwifi.BluetoothTestService`
+- `com.xtc.selftest.mobilephone.SimAbsentTestService`
+- `com.xtc.selftest.battery.ElectricityMeterService`
+- `com.xtc.selftest.battery.CurrentTestService`
+- `com.xtc.selftest.base.powermonitor.PowerMonitorService`
+- `com.xtc.selftest.base.camera.FileSaverService`
+- `com.xtc.selftest.sensor.light.LightSensorTestService`
+- `com.xtc.selftest.sensor.gsr.GsrSensorTestService`
+- `com.xtc.selftest.sensor.gyroscope.GyroUniformityTestService`
+- `com.xtc.selftest.sensor.accelerometer.AccUniformityTestService`
+- `com.xtc.selftest.sensor.TemperatureSensorTestService`
+- `com.xtc.selftest.sensor.airpressure.AirPressureDataService` [exported]
+
+### receiver（4）
+- 导出：4，其中无权限保护：4
+- `com.xtc.selftest.receiver.VAbOtaReceiver` [exported] actions=ota_test
+- `com.xtc.selftest.receiver.SecretCodeReceiver` [exported] actions=SECRET_CODE
+- `com.xtc.selftest.receiver.FactoryReceiver` [exported] actions=system
+- `com.xtc.selftest.aging.BootCompletedReceiver` [exported] actions=BOOT_COMPLETED
+
+### provider（1）
+- 导出：0，其中无权限保护：0
+- `androidx.startup.InitializationProvider`
+
+## 包结构（Top 25）
+- `io.reactivex.internal`：640
+- `com.xtc.selftest`：361
+- `com.google.zxing`：227
+- `com.google.android`：167
+- `androidx.appcompat.widget`：164
+- `jxl.write.biff`：117
+- `jxl.read.biff`：87
+- `a0`：84
+- `androidx.recyclerview.widget`：69
+- `jxl.biff.formula`：68
+- `androidx.fragment.app`：55
+- `androidx.appcompat.app`：50
+- `jxl.biff`：48
+- `androidx.lifecycle`：45
+- `jxl.biff.drawing`：45
+- `io.reactivex`：44
+- `h`：32
+- `jxl.write`：27
+- `s0`：27
+- `androidx.emoji2.text`：26
+- `jxl`：26
+- `androidx.core.widget`：25
+- `androidx.core.app`：24
+- `m1`：22
+- `b0`：21
+
+## 关注类（按名字命中支付/安全/上传/安装/连接等关键词，前 60）
+- `android.hardware.camera2.CameraAccessException`
+- `androidx.core.content.FileProvider`
+- `androidx.startup.InitializationProvider`
+- `com.google.zxing.aztec.encoder.BinaryShiftToken`
+- `com.google.zxing.aztec.encoder.SimpleToken`
+- `com.google.zxing.aztec.encoder.Token`
+- `com.google.zxing.client.result.SMSMMSResultParser`
+- `com.google.zxing.client.result.SMSParsedResult`
+- `com.google.zxing.client.result.SMSTOMMSTOResultParser`
+- `com.xtc.selftest.CameraActivity`
+- `com.xtc.selftest.aging.AudioRecordingAgingTestActivity`
+- `com.xtc.selftest.aging.CameraCaptureAgingTestActivity`
+- `com.xtc.selftest.aging.CameraFocusAgingTestActivity`
+- `com.xtc.selftest.aging.CameraOisAgingTestActivity`
+- `com.xtc.selftest.aging.CameraRecordingAgingTestActivity`
+- `com.xtc.selftest.aging.CameraSwitchAgingTestActivity`
+- `com.xtc.selftest.aging.PpgRecordPresAgingTestActivity`
+- `com.xtc.selftest.audio.AudioRecordingActivity`
+- `com.xtc.selftest.base.camera.CameraActor`
+- `com.xtc.selftest.base.camera.CameraDevice`
+- `com.xtc.selftest.base.camera.CameraManager`
+- `com.xtc.selftest.base.camera.CameraMode`
+- `com.xtc.selftest.base.camera.ICameraContext`
+- `com.xtc.selftest.base.camera.ICameraMode`
+- `com.xtc.selftest.base.powermonitor.PowerMonitorService`
+- `com.xtc.selftest.battery.PowerMonitorActivity`
+- `com.xtc.selftest.camera.CameraCaptureActivity`
+- `com.xtc.selftest.camera.CameraFocusActivity`
+- `com.xtc.selftest.camera.CameraInfoActivity`
+- `com.xtc.selftest.camera.CameraRecordingActivity`
+- `com.xtc.selftest.camera.CameraVendorInfoActivity`
+- `com.xtc.selftest.mobilephone.SignalStrengthActivity`
+- `com.xtc.selftest.sensor.mcu.McuLocationActivity`
+- `com.xtc.selftest.sensor.ppg.PpgRecordPresAgingTestActivity`
+- `io.reactivex.internal.subscriptions.AsyncSubscription`
+- `io.reactivex.processors.AsyncProcessor`
+- `io.reactivex.subjects.AsyncSubject`
+- `jxl.biff.AutoFilterInfoRecord`
+- `jxl.biff.AutoFilterRecord`
+- `jxl.biff.ConditionalFormatRangeRecord`
+- `jxl.biff.ConditionalFormatRecord`
+- `jxl.biff.ContinueRecord`
+- `jxl.biff.DataValidityListRecord`
+- `jxl.biff.DataValiditySettingsRecord`
+- `jxl.biff.FilterModeRecord`
+- `jxl.biff.FontRecord`
+- `jxl.biff.FormatRecord`
+- `jxl.biff.FormattingRecords`
+- `jxl.biff.NumFormatRecordsException`
+- `jxl.biff.PaletteRecord`
+- `jxl.biff.RecordData`
+- `jxl.biff.WorkspaceInformationRecord`
+- `jxl.biff.WritableRecordData`
+- `jxl.biff.XCTRecord`
+- `jxl.biff.XFRecord`
+- `jxl.biff.drawing.EscherRecord`
+- `jxl.biff.drawing.EscherRecordData`
+- `jxl.biff.drawing.EscherRecordType`
+- `jxl.biff.drawing.MsoDrawingGroupRecord`
+- `jxl.biff.drawing.MsoDrawingRecord`
+

@@ -1,0 +1,213 @@
+# CODE_MAP · XTCWeichat
+
+- 包名：`com.xtc.weichat`
+- 版本：`5.8.71.Develop_Qcom_AW_Weichat_J1008_Gb2d7fc36f7` ｜ 应用名：微聊
+- 源码目录：`sys/XTCWeichat/sources`
+- java 文件数：8075
+
+## 入口 / 组件
+- **LAUNCHER Activity**：`com.xtc.weichat.module.WeiChatActivity`
+
+### activity（90）
+- 导出：28，其中无权限保护：28
+- `com.xtc.web.core.jump.JumpManager` [exported]
+- `com.xtc.web.client.activity.WebViewActivity` [exported] actions=browser
+- `com.xtc.architecture.mvp.PermissionListActivity`
+- `com.xtc.ui.widget.selfstart.SelfStartActivity`
+- `com.xtc.ui.widget.privacy.PrivacyUriActivity`
+- `com.xtc.aitext.activity.AIRecordActivity`
+- `com.xtc.aitext.activity.SelectStyleActivity`
+- `com.xtc.aitext.activity.AIEditedActivity` [exported]
+- `com.xtc.business.common.widget.AuthorityEmptyActivity` [exported] actions=LAUNCH_EMPTY
+- `com.xtc.business.common.web.SinglePWebActivity`
+- `com.xtc.business.common.web.WebActivity` [exported] actions=WebActivity
+- `com.xtc.space.clean.view.SpaceCleanupActivity`
+- `com.xtc.space.clean.view.SpaceSelectActivity` [exported] actions=SPACE_CLEAR
+- `com.xtc.business.safety.report.view.ReportActivity` [exported] actions=action
+- `com.xtc.location.view.activity.LocationShareActivity`
+- `com.xtc.location.view.activity.LocationListActivity`
+- `com.xtc.location.view.activity.NavigationPreviewActivity`
+- `com.xtc.location.view.activity.LocationPreviewActivity`
+- `com.xtc.location.view.activity.SendLocationActivity`
+- `com.xtc.active.nearbyactivity.view.SinglePAnnounceContainerActivity` [exported] actions=SinglePAnnounceContainerActivity
+- `com.xtc.active.nearbyactivity.view.AnnounceContainerActivity` [exported] actions=AnnouncementActivity
+- `com.xtc.active.nearbyactivity.view.AnnouncementActivity` [exported] actions=AnnouncementActivity
+- `com.xtc.share.view.SinglePShareWebActivity` [exported]
+- `com.xtc.share.view.ShareWebActivity` [exported]
+- `com.xtc.share.view.ShareToChatActivity` [exported]
+- `com.xtc.emoji.module.view.EmojiSourceActivity`
+- `com.xtc.emoji.module.view.CameraEmoticonActivity`
+- `com.xtc.emoji.module.view.EmoticonsActivity`
+- `com.xtc.emoji.module.view.RabbitEmojiActivity`
+- `com.xtc.emoji.module.view.EmojiStoreActivity`
+- `com.xtc.emoji.module.view.NormalEmojiActivity`
+- `com.xtc.emoji.module.view.BigFaceEmojiActivity`
+- `com.xtc.emoji.module.view.EmojiLibActivity`
+- `com.xtc.emoji.module.dynamicvisual.view.DynamicVisualActivity`
+- `com.xtc.emoji.module.view.EmojiDetailActivity`
+- `com.xtc.conversation.recommend.view.RemindAuthorizationActivity`
+- `com.xtc.conversation.recommend.view.RecommendFriendsActivity` [exported] actions=RecommendFriendsActivity
+- `com.xtc.chat.group.module.joinclassgroup.view.NumberInputActivity`
+- `com.xtc.chat.group.module.view.ChooseAdminActivity`
+- `com.xtc.chat.group.module.view.activity.ChooseClassActivity`
+- `com.xtc.chat.group.module.view.activity.ChooseGradeActivity`
+- `com.xtc.chat.group.module.view.activity.ChooseSchoolActivity`
+- `com.xtc.chat.group.module.joinclassgroup.view.CompleteInfoActivity` [exported] actions=info
+- `com.xtc.chat.group.intercom.module.activity.IntercomRecordActivity`
+- `com.xtc.chat.group.intercom.module.activity.IntercomPersonalActivity`
+- `com.xtc.chat.group.intercom.module.activity.IntercomMoreActivity`
+- `com.xtc.chat.group.intercom.module.activity.IntercomGroupActivity`
+- `com.xtc.chat.group.intercom.module.activity.IntercomMatchActivity`
+- `com.xtc.chat.group.intercom.module.activity.IntercomMainActivity` [exported] actions=IntercomMainActivity
+- `com.xtc.chat.group.module.view.activity.ClassActivitiesActivity` [exported]
+- `com.xtc.chat.group.module.groupnotice.activity.AddNoticeActivity`
+- `com.xtc.chat.group.module.groupnotice.activity.SelectNoticeThemeActivity`
+- `com.xtc.chat.group.module.groupnotice.activity.VoiceToWordActivity`
+- `com.xtc.chat.group.module.view.activity.DeleteFriendActivity`
+- `com.xtc.chat.group.module.view.activity.InviteFriendActivity`
+- `com.xtc.chat.group.module.view.activity.JoinClassGroupActivity`
+- `com.xtc.chat.group.module.view.activity.ChoseInfoActivity`
+- `com.xtc.chat.group.module.view.activity.ClassGroupActivity`
+- `com.xtc.chat.group.module.view.activity.ManageGroupActivity`
+- `com.xtc.chat.group.module.view.activity.AddGroupActivity` [exported] actions=AddGroupActivity
+- … 其余 30 个见 manifest.txt
+
+### service（24）
+- 导出：14，其中无权限保护：14
+- `com.xtc.model.common.download.ModelDownloadService`
+- `com.xtc.bigdata.collector.exception.CrashIntentService`
+- `com.xtc.downloadlib.service.NetworkMonitorService` [exported]
+- `com.xtc.speech.server.AsrService` [exported] actions=asrservice
+- `com.xtc.nearapi.ble.service.BleManagerService`
+- `com.xtc.aitext.service.AITextCreateService` [exported] actions=service
+- `com.xtc.backup.service.BackupService` [exported] actions=BACKUP_ACTION,RESTORE_ACTION
+- `com.xtc.backup.service.CopyVoiceFileService`
+- `com.xtc.assistant.service.AssistantService` [exported] actions=directive
+- `com.xtc.business.common.init.InitService` actions=ACTION_INIT_SERVICE_BASE_DATA
+- `com.xtc.space.service.StorageManagerService` [exported] actions=ACTION_SRORAGE_MANAGER
+- `com.xtc.space.service.ChatDeleteService` [exported] actions=ACTION_DELETE_SERVICE
+- `com.xtc.deal.message.service.MsgService` [exported] actions=ACTION_MSG_SERVICE_BIND
+- `com.baidu.location.f`
+- `com.xtc.location.report.LocationReportHeartbeatService` [exported] actions=REPORT_HEARTBEAT
+- `com.xtc.push.service.KeepAliveService`
+- `com.xtc.push.serve.ReceivePushMsgService` [exported] actions=add,update,remove
+- `com.xtc.active.nearbyactivity.serve.EmptyService` [exported]
+- `com.xtc.share.presenter.ShareToChatService` [exported] actions=service
+- `com.xtc.chat.group.intercom.playvoice.IntercomPlayVoiceService`
+- `com.xtc.chat.message.service.LocationInfoByIpService`
+- `com.xtc.chat.message.service.AudioFilePlayService` [exported]
+- `com.xtc.chat.message.service.BirVoiceWishService` [exported]
+- `com.xtc.conversation.service.RemoveFriendService` actions=RemoveFriendService
+
+### receiver（8）
+- 导出：6，其中无权限保护：6
+- `com.xtc.bigdata.monitor.receiver.MonitorStartReceiver` [exported] actions=watchdogs,ACTION_CHANGE_REGION
+- `com.xtc.system.music.notification.MusicNotificationReceiver`
+- `com.xtc.space.receiver.StorageManagerReceiver` [exported] actions=WEICHAT_RECORD_SIZE,DELETE_RECORD_SIZE
+- `com.xtc.location.report.LocationReportReceiver` [exported] actions=REPORT_HEARTBEAT
+- `com.xtc.push.receive.WeiChatDataReceiver` [exported] actions=ACTIOON_CHANGE_LANGUAGE,MEDIA_MOUNTED,SYNC_DATA_WEICHAT
+- `com.xtc.push.receive.WeiChatReceiver` actions=sync_response
+- `com.xtc.conversation.receiver.ClassModeReceiver` [exported] actions=ACTION,OFFICIAL_DISABLED,changed
+- `com.xtc.xtcoco.CodeCoverageReceiver` [exported] actions=ec
+
+### provider（9）
+- 导出：8，其中无权限保护：8
+- `com.xtc.web.core.provider.JumpContentProvider` [exported]
+- `com.xtc.dns.provider.HttpDnsContentProvider` [exported]
+- `com.xtc.funlist.contentProvider.FuncContentProvider` [exported]
+- `androidx.core.content.FileProvider` [perm=BACKUP_RESTORE]
+- `com.xtc.business.common.provider.WeichatAuthorityProvider` [exported]
+- `com.xtc.deal.message.helper.ScreenshotProvide` [exported]
+- `com.xtc.share.model.AppShareProvider` [exported]
+- `com.xtc.conversation.contentprovider.ConversationContentProvider` [exported]
+- `com.xtc.xtcoco.EcFileProvider` [exported]
+
+## 包结构（Top 25）
+- `com.xtc.chat`：876
+- `com.badlogic.gdx`：375
+- `com.xtc.data`：341
+- `org.apache.commons`：329
+- `com.xtc.ui`：226
+- `org.checkerframework.checker`：208
+- `com.xtc.common`：189
+- `com.alibaba.fastjson`：172
+- `rx.internal.operators`：164
+- `kotlinx.coroutines`：154
+- `com.alibaba.sdk`：148
+- `com.xtc.web`：142
+- `com.alibaba.android`：128
+- `kotlinx.coroutines.flow`：127
+- `org.conscrypt`：123
+- `com.xtc.utils`：122
+- `com.xtc.conversation`：121
+- `org.mp4parser.aspectj`：113
+- `com.airbnb.lottie`：108
+- `kotlin.collections`：104
+- `kotlin`：99
+- `kotlinx.coroutines.channels`：98
+- `com.xtc.business`：86
+- `com.j256.ormlite`：85
+- `kotlin.jvm.internal`：85
+
+## 关注类（按名字命中支付/安全/上传/安装/连接等关键词，前 60）
+- `androidx.appcompat.widget.ShareActionProvider`
+- `androidx.asynclayoutinflater.view.AsyncLayoutInflater`
+- `androidx.constraintlayout.motion.widget.DesignTool`
+- `androidx.core.content.ContentProviderCompat`
+- `androidx.core.content.FileProvider`
+- `androidx.core.location.LocationCompat`
+- `androidx.core.location.LocationManagerCompat`
+- `androidx.core.net.DatagramSocketWrapper`
+- `androidx.core.os.CancellationSignal`
+- `androidx.core.provider.FontProvider`
+- `androidx.core.view.ActionProvider`
+- `androidx.core.view.ViewPropertyAnimatorUpdateListener`
+- `androidx.core.view.accessibility.AccessibilityNodeProviderCompat`
+- `androidx.core.view.accessibility.AccessibilityRecordCompat`
+- `androidx.fragment.app.BackStackRecord`
+- `androidx.lifecycle.HasDefaultViewModelProviderFactory`
+- `androidx.lifecycle.ViewModelProvider`
+- `androidx.lifecycle.ViewModelProviderKt`
+- `androidx.loader.content.AsyncTaskLoader`
+- `androidx.loader.content.ModernAsyncTask`
+- `androidx.media.VolumeProviderCompat`
+- `androidx.media.VolumeProviderCompatApi21`
+- `androidx.recyclerview.widget.AdapterListUpdateCallback`
+- `androidx.recyclerview.widget.AsyncDifferConfig`
+- `androidx.recyclerview.widget.AsyncListDiffer`
+- `androidx.recyclerview.widget.AsyncListUtil`
+- `androidx.recyclerview.widget.BatchingListUpdateCallback`
+- `androidx.recyclerview.widget.ListUpdateCallback`
+- `com.alibaba.android.arouter.facade.template.IProvider`
+- `com.alibaba.android.arouter.facade.template.IProviderGroup`
+- `com.alibaba.android.arouter.facade.template.IRouteRoot`
+- `com.alibaba.android.arouter.routes.ARouter$$Group$$BackUp`
+- `com.alibaba.android.arouter.routes.ARouter$$Group$$Location`
+- `com.alibaba.android.arouter.routes.ARouter$$Providers$$arouterapi`
+- `com.alibaba.android.arouter.routes.ARouter$$Providers$$basicsassistant`
+- `com.alibaba.android.arouter.routes.ARouter$$Providers$$basicsbackup`
+- `com.alibaba.android.arouter.routes.ARouter$$Providers$$basicsdataconversation`
+- `com.alibaba.android.arouter.routes.ARouter$$Providers$$basicsdataemoji`
+- `com.alibaba.android.arouter.routes.ARouter$$Providers$$basicsdatagroup`
+- `com.alibaba.android.arouter.routes.ARouter$$Providers$$basicsdatasafety`
+- `com.alibaba.android.arouter.routes.ARouter$$Providers$$basicsdealmessage`
+- `com.alibaba.android.arouter.routes.ARouter$$Providers$$basicsequityeffect`
+- `com.alibaba.android.arouter.routes.ARouter$$Providers$$basicsmedia`
+- `com.alibaba.android.arouter.routes.ARouter$$Providers$$basicsmessagenotification`
+- `com.alibaba.android.arouter.routes.ARouter$$Providers$$businessactive`
+- `com.alibaba.android.arouter.routes.ARouter$$Providers$$businesschatgroup`
+- `com.alibaba.android.arouter.routes.ARouter$$Providers$$businesschatmessage`
+- `com.alibaba.android.arouter.routes.ARouter$$Providers$$businessconversation`
+- `com.alibaba.android.arouter.routes.ARouter$$Providers$$businessemoji`
+- `com.alibaba.android.arouter.routes.ARouter$$Providers$$businesslocation`
+- `com.alibaba.android.arouter.routes.ARouter$$Providers$$businesssafety`
+- `com.alibaba.android.arouter.routes.ARouter$$Providers$$businessshare`
+- `com.alibaba.android.arouter.routes.ARouter$$Providers$$businessspacemanager`
+- `com.alibaba.android.arouter.routes.ARouter$$Root$$arouterapi`
+- `com.alibaba.android.arouter.routes.ARouter$$Root$$basicsassistant`
+- `com.alibaba.android.arouter.routes.ARouter$$Root$$basicsbackup`
+- `com.alibaba.android.arouter.routes.ARouter$$Root$$basicsdataconversation`
+- `com.alibaba.android.arouter.routes.ARouter$$Root$$basicsdataemoji`
+- `com.alibaba.android.arouter.routes.ARouter$$Root$$basicsdatagroup`
+- `com.alibaba.android.arouter.routes.ARouter$$Root$$basicsdatasafety`
+

@@ -1,0 +1,194 @@
+# CODE_MAP · XTCSport
+
+- 包名：`com.xtc.sport`
+- 版本：`11.6.33.Develop_AW_Sport_J645_Ga36bcdc_D` ｜ 应用名：运动
+- 源码目录：`sys/XTCSport/sources`
+- java 文件数：5798
+
+## 入口 / 组件
+- **LAUNCHER Activity**：`com.xtc.sport.LaunchActivity`
+
+### activity（101）
+- 导出：6，其中无权限保护：6
+- `com.xtc.web.client.activity.WebViewActivity` [exported] actions=browser
+- `com.xtc.web.core.jump.JumpManager` [exported]
+- `com.xtc.ui.widget.selfstart.SelfStartActivity`
+- `com.xtc.ui.widget.privacy.PrivacyUriActivity`
+- `com.xtc.sport.common.activity.WebViewActivity` [exported]
+- `com.xtc.sport.common.activity.ShareActivity` [exported]
+- `com.xtc.sport.teach.activity.TeachActivity`
+- `com.xtc.sport.teach.activity.TestItemActivity`
+- `com.xtc.sport.teach.activity.TestVideoActivity`
+- `com.xtc.sport.teach.activity.TestDetailsItemActivity`
+- `com.xtc.sport.exercise.business.face2face.DemoActivity`
+- `com.xtc.sport.exercise.activity.funny.FunFriendActivity`
+- `com.xtc.sport.exercise.activity.funny.FunRecordActivity`
+- `com.xtc.sport.exercise.activity.funny.FunRunActivity`
+- `com.xtc.sport.exercise.activity.funny.DrawPathActivity`
+- `com.xtc.sport.exercise.activity.funny.FunMapActivity`
+- `com.xtc.sport.exercise.activity.SportSwimConfirmActivity`
+- `com.xtc.sport.exercise.activity.SportConfirmActivity`
+- `com.xtc.sport.exercise.activity.swimming.SwimmingActivity`
+- `com.xtc.sport.exercise.activity.rockclimb.RockClimbActivity`
+- `com.xtc.sport.exercise.activity.golf.GolfActivity`
+- `com.xtc.sport.exercise.activity.walk.WalkRecognitionActivity`
+- `com.xtc.sport.exercise.activity.walk.WalkActivity`
+- `com.xtc.sport.exercise.activity.basketball.BasketballActivity`
+- `com.xtc.sport.exercise.activity.hotdance.HotDanceActivity`
+- `com.xtc.sport.exercise.activity.streetdance.StreetDanceActivity`
+- `com.xtc.sport.exercise.activity.badminton.BadmintonActivity`
+- `com.xtc.sport.exercise.activity.tabletennis.TableTennisActivity`
+- `com.xtc.sport.exercise.activity.skate.SkateActivity`
+- `com.xtc.sport.exercise.activity.skiing.SkiingActivity`
+- `com.xtc.sport.exercise.activity.climb.ClimbActivity`
+- `com.xtc.sport.exercise.activity.ride.RidePkRingActivity`
+- `com.xtc.sport.exercise.activity.ride.RideRecognitionActivity`
+- `com.xtc.sport.exercise.activity.ride.RideActivity`
+- `com.xtc.sport.exercise.activity.run.RunTrackActivity`
+- `com.xtc.sport.exercise.activity.ExercisePlanActivity`
+- `com.xtc.sport.exercise.activity.PPGTipActivity`
+- `com.xtc.sport.exercise.activity.GdprTipActivity`
+- `com.xtc.sport.exercise.activity.situps.SitupsPKRabbitActivity`
+- `com.xtc.sport.exercise.activity.situps.SitupsPKRingActivity`
+- `com.xtc.sport.exercise.activity.situps.SitupsPKFace2FaceActivity`
+- `com.xtc.sport.exercise.activity.situps.SitupsPKActivity`
+- `com.xtc.sport.exercise.activity.situps.SitupsNoLimitedActivity`
+- `com.xtc.sport.exercise.activity.SingleSportPlanActivity`
+- `com.xtc.sport.exercise.activity.situps.SitupsLimitedDetailActivity`
+- `com.xtc.sport.exercise.activity.situps.SitupsLimitedActivity`
+- `com.xtc.sport.exercise.activity.skipping.SkippingPKRabbitActivity`
+- `com.xtc.sport.exercise.activity.skipping.SkippingPKRingActivity`
+- `com.xtc.sport.exercise.activity.skipping.SkippingPKFace2FaceActivity`
+- `com.xtc.sport.exercise.activity.skipping.SkippingPKActivity`
+- `com.xtc.sport.exercise.activity.skipping.SkippingLimitedDetailActivity`
+- `com.xtc.sport.exercise.activity.skipping.SkippingLimitedActivity`
+- `com.xtc.sport.exercise.activity.skipping.SkippingNoLimitedActivity`
+- `com.xtc.sport.exercise.activity.FaceToFaceActivity`
+- `com.xtc.sport.exercise.activity.SportPKDetailV2Activity`
+- `com.xtc.sport.exercise.activity.SportPKDetailActivity`
+- `com.xtc.sport.exercise.activity.run.RunPKRabbitActivity`
+- `com.xtc.sport.exercise.activity.run.RunPKRingActivity`
+- `com.xtc.sport.exercise.activity.run.RunPKFaceToFaceActivity`
+- `com.xtc.sport.exercise.activity.run.RunPKActivity`
+- … 其余 41 个见 manifest.txt
+
+### service（10）
+- 导出：2，其中无权限保护：2
+- `com.xtc.bigdata.collector.exception.CrashIntentService`
+- `androidx.room.MultiInstanceInvalidationService`
+- `androidx.camera.core.impl.MetadataHolderService`
+- `com.xtc.sport.common.service.ResDownloadService`
+- `com.xtc.sport.common.assistant.service.SportAssistantService` [exported] actions=directive
+- `com.xtc.sport.exercise.service.HeightScreenRecordService`
+- `com.xtc.sport.exercise.service.SensorForegroundService` actions=START_SENSOR_SERVICE
+- `com.xtc.sport.exercise.service.UploadService` actions=UPLOAD_SERVICE
+- `com.xtc.sport.home.service.VirtualSelfService` [exported]
+- `com.xtc.sport.PushService`
+
+### receiver（6）
+- 导出：5，其中无权限保护：5
+- `com.xtc.xtcoco.CodeCoverageReceiver` [exported] actions=ec
+- `com.xtc.bigdata.monitor.receiver.MonitorStartReceiver` [exported] actions=watchdogs,ACTION_CHANGE_REGION
+- `com.xtc.sport.home.receiver.VirtualChangeReceiver` [exported] actions=dynamicselfchange,staticselfchange
+- `com.xtc.sport.SensorChangeReceiver` [exported] actions=REGISTER_SENSOR
+- `com.xtc.sport.PushReceiver` actions=data
+- `com.xtc.sport.app_widget.SportWidgetProvider` [exported] actions=APPWIDGET_UPDATE,WidgetProvider,UPDATE_WIDGET_FOR_MAIN
+
+### provider（6）
+- 导出：3，其中无权限保护：3
+- `com.xtc.web.core.provider.JumpContentProvider` [exported]
+- `com.xtc.dns.provider.HttpDnsContentProvider` [exported]
+- `com.xtc.sport.common.provider.KillSelfProvider`
+- `androidx.startup.InitializationProvider`
+- `androidx.core.content.FileProvider`
+- `com.xtc.sport.app_widget.CardWidgetProvider` [exported]
+
+## 包结构（Top 25）
+- `com.xtc.sport`：517
+- `e.c.a`：401
+- `e.n.v`：259
+- `e.e.a`：248
+- `com.googlecode.mp4parser`：189
+- `e.d.a`：180
+- `d.d.b`：159
+- `com.amap.api`：142
+- `com.xtc.framework`：131
+- `com.xtc.web`：116
+- `e.a.a`：116
+- `com.coremedia.iso`：110
+- `e.h.a`：100
+- `d.d.a`：97
+- `e.b.b`：97
+- `j.a`：96
+- `com.autonavi.base`：78
+- `e.g.d`：73
+- `com.xtc.shareapi`：63
+- `e.g.a`：59
+- `g.a.p`：59
+- `d.b.p`：54
+- `j.a.p3`：48
+- `com.alibaba.android`：46
+- `com.badlogic.gdx`：46
+
+## 关注类（按名字命中支付/安全/上传/安装/连接等关键词，前 60）
+- `androidx.camera.camera2.Camera2Config`
+- `androidx.camera.lifecycle.LifecycleCameraRepository`
+- `androidx.core.content.FileProvider`
+- `androidx.startup.InitializationProvider`
+- `com.alibaba.android.arouter.facade.template.IProvider`
+- `com.alibaba.android.arouter.facade.template.IProviderGroup`
+- `com.alibaba.android.arouter.facade.template.IRouteRoot`
+- `com.alibaba.android.arouter.routes.ARouter$$Providers$$app`
+- `com.alibaba.android.arouter.routes.ARouter$$Providers$$arouterapi`
+- `com.alibaba.android.arouter.routes.ARouter$$Providers$$libcommon`
+- `com.alibaba.android.arouter.routes.ARouter$$Providers$$moduleexercise`
+- `com.alibaba.android.arouter.routes.ARouter$$Providers$$modulehome`
+- `com.alibaba.android.arouter.routes.ARouter$$Providers$$moduleteach`
+- `com.alibaba.android.arouter.routes.ARouter$$Root$$app`
+- `com.alibaba.android.arouter.routes.ARouter$$Root$$arouterapi`
+- `com.alibaba.android.arouter.routes.ARouter$$Root$$libcommon`
+- `com.alibaba.android.arouter.routes.ARouter$$Root$$moduleexercise`
+- `com.alibaba.android.arouter.routes.ARouter$$Root$$modulehome`
+- `com.alibaba.android.arouter.routes.ARouter$$Root$$moduleteach`
+- `com.amap.api.maps.CameraUpdate`
+- `com.amap.api.maps.CameraUpdateFactory`
+- `com.amap.api.maps.LocationSource`
+- `com.amap.api.maps.model.AMapCameraInfo`
+- `com.amap.api.maps.model.CameraPosition`
+- `com.amap.api.maps.model.CameraPositionCreator`
+- `com.amap.api.maps.model.HeatmapTileProvider`
+- `com.amap.api.maps.model.MyLocationStyle`
+- `com.amap.api.maps.model.MyLocationStyleCreator`
+- `com.amap.api.maps.model.TileProvider`
+- `com.amap.api.maps.model.UrlTileProvider`
+- `com.amap.api.trace.TraceLocation`
+- `com.autonavi.amap.mapcore.AbstractCameraUpdateMessage`
+- `com.autonavi.amap.mapcore.Inner_3dMap_location`
+- `com.autonavi.amap.mapcore.Inner_3dMap_locationListener`
+- `com.autonavi.amap.mapcore.Inner_3dMap_locationManagerBase`
+- `com.autonavi.amap.mapcore.Inner_3dMap_locationOption`
+- `com.autonavi.base.ae.gmap.TerrainOverlayProvider`
+- `com.autonavi.base.ae.gmap.bean.TileProviderInner`
+- `com.autonavi.base.ae.gmap.bean.TileSourceProvider`
+- `com.autonavi.base.amap.mapcore.AMapNativeGlOverlayLayer`
+- `com.autonavi.base.amap.mapcore.NativeBase`
+- `com.autonavi.base.amap.mapcore.annotations.AccessedByNativeCode`
+- `com.autonavi.base.amap.mapcore.annotations.CalledByNativeCode`
+- `com.coremedia.iso.boxes.ItemLocationBox`
+- `com.coremedia.iso.boxes.RecordingYearBox`
+- `com.coremedia.iso.boxes.SyncSampleBox`
+- `com.coremedia.iso.boxes.threegpp26244.LocationInformationBox`
+- `com.google.webp.libwebpJNI`
+- `com.googlecode.mp4parser.authoring.tracks.CencEncryptedTrack`
+- `com.googlecode.mp4parser.authoring.tracks.webvtt.sampleboxes.CuePayloadBox`
+- `com.googlecode.mp4parser.boxes.AbstractSampleEncryptionBox`
+- `com.googlecode.mp4parser.boxes.AbstractTrackEncryptionBox`
+- `com.googlecode.mp4parser.boxes.apple.AppleRecordingYear2Box`
+- `com.googlecode.mp4parser.boxes.apple.AppleRecordingYearBox`
+- `com.googlecode.mp4parser.boxes.apple.AppleVariableSignedIntegerBox`
+- `com.googlecode.mp4parser.boxes.cenc.CencDecryptingSampleList`
+- `com.googlecode.mp4parser.boxes.cenc.CencEncryptingSampleList`
+- `com.googlecode.mp4parser.boxes.dece.BaseLocationBox`
+- `com.googlecode.mp4parser.boxes.dece.SampleEncryptionBox`
+- `com.googlecode.mp4parser.boxes.mp4.samplegrouping.CencSampleEncryptionInformationGroupEntry`
+

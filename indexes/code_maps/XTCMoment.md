@@ -1,0 +1,176 @@
+# CODE_MAP · XTCMoment
+
+- 包名：`com.xtc.moment`
+- 版本：`5.5.70.Develop_AW_Moment_J649_G1fdb7ff_Dc3e4609c` ｜ 应用名：好友圈
+- 源码目录：`sys/XTCMoment/sources`
+- java 文件数：10197
+
+## 入口 / 组件
+- **LAUNCHER Activity**：`com.xtc.moment.module.main.MomentActivity`
+
+### activity（43）
+- 导出：13，其中无权限保护：13
+- `com.xtc.aitext.activity.AIRecordActivity`
+- `com.xtc.aitext.activity.SelectStyleActivity`
+- `com.xtc.aitext.activity.AIEditedActivity` [exported]
+- `com.xtc.web.client.activity.WebViewActivity` [exported] actions=browser
+- `com.xtc.web.core.jump.JumpManager` [exported]
+- `com.xtc.ui.widget.selfstart.SelfStartActivity`
+- `com.xtc.ui.widget.privacy.PrivacyUriActivity`
+- `com.xtc.architecture.mvp.PermissionListActivity`
+- `com.xtc.moment.module.publish.topic.TopicActivity`
+- `com.xtc.moment.module.trim.TrimVideoActivity`
+- `com.xtc.moment.module.comment.CommentLbsDetailActivity`
+- `com.xtc.moment.module.comment.CommentLbsActivity`
+- `com.xtc.moment.module.publish.location.PublishPoiActivity`
+- `com.xtc.moment.module.personalinfo.PersonalCardActivity`
+- `com.xtc.moment.module.community.AboutMomentActivity` [exported]
+- `com.xtc.moment.module.publish.multi.PushPictureActivity` [exported] actions=pushPictureActivity
+- `com.xtc.moment.module.community.CommunityConversationActivity`
+- `com.xtc.moment.module.community.CommunityConversationDetailActivity`
+- `com.xtc.moment.module.like.likerule.LikeRuleShowActivity`
+- `com.xtc.moment.module.gift.GiftDetailsActivity`
+- `com.xtc.moment.module.widget.livephotoView.PlayLivePhotoActivity`
+- `com.xtc.moment.share.view.SinglePShowH5Activity` [exported]
+- `com.xtc.moment.share.view.ShowH5Activity` [exported]
+- `com.xtc.moment.module.space.SpaceCleanupActivity` [exported] actions=SPACE_CLEAR
+- `com.xtc.moment.share.view.ShareToMomentActivity` [exported]
+- `com.xtc.moment.module.personalinfo.AccountInfoActivity`
+- `com.xtc.moment.module.playvideo.PlayVideoActivity`
+- `com.xtc.moment.module.report.ReportActivity`
+- `com.xtc.moment.module.widget.PhotoPreviewActivity`
+- `com.xtc.moment.module.like.MomentLikesActivity`
+- `com.xtc.moment.module.like.NewLikeActivity`
+- `com.xtc.moment.module.publish.location.PublishLocationActivity`
+- `com.xtc.moment.module.publish.moodorstate.MoodOrStateActivity`
+- `com.xtc.moment.module.details.MemoryTextAllActivity`
+- `com.xtc.moment.module.details.MomentDetailsActivity`
+- `com.xtc.moment.module.share.ShareActivity` [exported] actions=ShareActivity
+- `com.xtc.moment.module.scope.FriendsVisibleRangeActivity`
+- `com.xtc.moment.module.publish.visible.friends.VisibleFriendsListActivity` [exported]
+- `com.xtc.moment.module.publish.text.PushTextActivity`
+- `com.xtc.moment.module.publish.visible.VisibleTypeActivity`
+- `com.xtc.moment.module.publish.PublishActivity` [exported]
+- `com.xtc.moment.module.main.MomentActivity` [exported] actions=MAIN,directive,deeplink
+- `com.xtc.moment.module.publish.multi.BigPicturePageActivity`
+
+### service（8）
+- 导出：4，其中无权限保护：4
+- `com.xtc.model.common.download.ModelDownloadService`
+- `com.xtc.aitext.service.AITextCreateService` [exported] actions=service
+- `com.xtc.bigdata.collector.exception.CrashIntentService`
+- `com.xtc.downloadlib.service.NetworkMonitorService` [exported]
+- `com.xtc.moment.service.IMMomentService` actions=response
+- `com.xtc.moment.service.KeepAliveService`
+- `com.xtc.moment.module.assistant.AssistantService` [exported] actions=directive
+- `com.xtc.moment.service.PublishService` [exported]
+
+### receiver（6）
+- 导出：5，其中无权限保护：5
+- `com.xtc.bigdata.monitor.receiver.MonitorStartReceiver` [exported] actions=watchdogs,ACTION_CHANGE_REGION
+- `com.xtc.xtcoco.CodeCoverageReceiver` [exported] actions=ec
+- `com.xtc.moment.receiver.ModuleSwitchReceiver` [exported] actions=INIT_ACTION,FUN_DATA_INIT_COMPLETE
+- `com.xtc.moment.receiver.ContactChangeReceiver` [exported] actions=broadcast,broadcast
+- `com.xtc.moment.push.MomentDataReceiver` [exported] actions=ACTIOON_CHANGE_LANGUAGE,ACTION_CHANGE_REGION
+- `com.xtc.moment.push.MomentIMReceiver` actions=data
+
+### provider（8）
+- 导出：8，其中无权限保护：8
+- `com.xtc.web.core.provider.JumpContentProvider` [exported]
+- `com.xtc.dns.provider.HttpDnsContentProvider` [exported]
+- `com.xtc.xtcoco.EcFileProvider` [exported]
+- `com.xtc.moment.provider.ScreenshotProvide` [exported]
+- `com.xtc.moment.provider.LikeMessageProvider` [exported]
+- `com.xtc.moment.provider.CommentProvider` [exported]
+- `com.xtc.moment.provider.MomentProvider` [exported]
+- `com.xtc.moment.share.model.AppShareProvider` [exported]
+
+## 包结构（Top 25）
+- `com.xtc.moment`：1041
+- `com.badlogic.gdx`：615
+- `android.support.v4`：440
+- `org.apache.commons`：329
+- `com.bumptech.glide`：290
+- `com.xtc.ui`：266
+- `com.googlecode.mp4parser`：221
+- `com.xtc.framework`：214
+- `org.checkerframework.checker`：208
+- `com.j256.ormlite`：183
+- `android.support.v7`：177
+- `com.alibaba.fastjson`：172
+- `rx.internal.operators`：163
+- `com.google.protobuf`：155
+- `com.qiniu.android`：151
+- `kotlinx.coroutines`：151
+- `com.xtc.web`：141
+- `kotlinx.coroutines.flow`：126
+- `org.conscrypt`：123
+- `kotlin.collections`：120
+- `com.coremedia.iso`：114
+- `org.mp4parser.aspectj`：113
+- `kotlinx.coroutines.channels`：112
+- `com.xtc.utils`：110
+- `com.airbnb.lottie`：108
+
+## 关注类（按名字命中支付/安全/上传/安装/连接等关键词，前 60）
+- `android.support.v4.animation.AnimatorProvider`
+- `android.support.v4.animation.AnimatorUpdateListenerCompat`
+- `android.support.v4.animation.GingerbreadAnimatorCompatProvider`
+- `android.support.v4.animation.HoneycombMr1AnimatorCompatProvider`
+- `android.support.v4.app.BackStackRecord`
+- `android.support.v4.content.AsyncTaskLoader`
+- `android.support.v4.content.FileProvider`
+- `android.support.v4.content.ModernAsyncTask`
+- `android.support.v4.media.VolumeProviderCompat`
+- `android.support.v4.media.VolumeProviderCompatApi21`
+- `android.support.v4.net.DatagramSocketWrapper`
+- `android.support.v4.os.AsyncTaskCompat`
+- `android.support.v4.os.AsyncTaskCompatHoneycomb`
+- `android.support.v4.os.CancellationSignal`
+- `android.support.v4.os.CancellationSignalCompatJellybean`
+- `android.support.v4.view.ActionProvider`
+- `android.support.v4.view.AsyncLayoutInflater`
+- `android.support.v4.view.ViewPropertyAnimatorUpdateListener`
+- `android.support.v4.view.accessibility.AccessibilityNodeProviderCompat`
+- `android.support.v4.view.accessibility.AccessibilityNodeProviderCompatJellyBean`
+- `android.support.v4.view.accessibility.AccessibilityNodeProviderCompatKitKat`
+- `android.support.v4.view.accessibility.AccessibilityRecordCompat`
+- `android.support.v4.view.accessibility.AccessibilityRecordCompatIcs`
+- `android.support.v4.view.accessibility.AccessibilityRecordCompatIcsMr1`
+- `android.support.v4.view.accessibility.AccessibilityRecordCompatJellyBean`
+- `android.support.v7.util.AsyncListUtil`
+- `android.support.v7.util.BatchingListUpdateCallback`
+- `android.support.v7.util.ListUpdateCallback`
+- `android.support.v7.widget.ShareActionProvider`
+- `com.alibaba.android.mnnkit.monitor.MNNMonitor`
+- `com.baidu.speech.core.BDSCoreJniInterface`
+- `com.baidu.speech.easr.easrNativeJni`
+- `com.coremedia.iso.boxes.ItemLocationBox`
+- `com.coremedia.iso.boxes.RecordingYearBox`
+- `com.coremedia.iso.boxes.SyncSampleBox`
+- `com.coremedia.iso.boxes.threegpp26244.LocationInformationBox`
+- `com.google.gson.internal.PreJava9DateFormatProvider`
+- `com.google.gson.reflect.TypeToken`
+- `com.google.gson.stream.JsonToken`
+- `com.google.webp.libwebpJNI`
+- `com.googlecode.mp4parser.authoring.builder.SyncSampleIntersectFinderImpl`
+- `com.googlecode.mp4parser.authoring.tracks.CencDecryptingTrackImpl`
+- `com.googlecode.mp4parser.authoring.tracks.CencEncryptedTrack`
+- `com.googlecode.mp4parser.authoring.tracks.CencEncryptingTrackImpl`
+- `com.googlecode.mp4parser.authoring.tracks.webvtt.sampleboxes.CuePayloadBox`
+- `com.googlecode.mp4parser.boxes.AbstractSampleEncryptionBox`
+- `com.googlecode.mp4parser.boxes.AbstractTrackEncryptionBox`
+- `com.googlecode.mp4parser.boxes.apple.AppleRecordingYear2Box`
+- `com.googlecode.mp4parser.boxes.apple.AppleRecordingYearBox`
+- `com.googlecode.mp4parser.boxes.apple.AppleVariableSignedIntegerBox`
+- `com.googlecode.mp4parser.boxes.cenc.CencDecryptingSampleList`
+- `com.googlecode.mp4parser.boxes.cenc.CencEncryptingSampleList`
+- `com.googlecode.mp4parser.boxes.dece.BaseLocationBox`
+- `com.googlecode.mp4parser.boxes.dece.SampleEncryptionBox`
+- `com.googlecode.mp4parser.boxes.mp4.samplegrouping.CencSampleEncryptionInformationGroupEntry`
+- `com.googlecode.mp4parser.boxes.piff.PiffSampleEncryptionBox`
+- `com.googlecode.mp4parser.boxes.piff.PiffTrackEncryptionBox`
+- `com.j256.ormlite.sqlcipher.DatabaseEncrypted`
+- `com.j256.ormlite.stmt.PreparedUpdate`
+- `com.j256.ormlite.stmt.UpdateBuilder`
+
